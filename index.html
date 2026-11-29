@@ -158,32 +158,17 @@ td{font-size:14px}
   .nav{grid-template-columns:1fr 1fr}
   .heading h2{font-size:22px}
 }
-</style>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
-<style>.field textarea,textarea.ta{border:1px solid #cbd8e4;border-radius:9px;padding:10px 11px;min-width:0;width:100%;color:var(--ink);background:#fff}.hdr3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-bottom:12px}.hdr3 .box{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff}.sch-title{font-size:20px;font-weight:800;color:var(--navy);margin:6px 0 10px;text-align:center}.menu-sel{margin-top:4px;border:1px dashed #9bb7d0;border-radius:8px;padding:6px 8px;background:#f7fafc;font-size:13px}</style>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
-<style>
-body{background:linear-gradient(180deg,#eaf3fb 0,#f6f9fc 260px,#f3f7fb)}
-.top{background:linear-gradient(115deg,#0d2b4a,#1769aa 55%,#17a7a0 85%,#f0b84b 130%);box-shadow:0 8px 28px rgba(18,59,99,.25)}
-.primary{background:linear-gradient(135deg,#1769aa,#17a7a0);box-shadow:0 4px 12px rgba(23,105,170,.25)}
-.primary:hover:not(:disabled){background:linear-gradient(135deg,#12568c,#118a84)}
-.soft{background:linear-gradient(135deg,#e6f1fb,#e3f6f4)}
-.danger{background:linear-gradient(135deg,#fff0ef,#ffe6e0)}
-.side{border-top:4px solid var(--cyan)}
-.nav button{border-radius:12px}
-.nav button.sel{background:linear-gradient(135deg,#dff0fc,#dcf5f2);color:var(--blue);box-shadow:inset 3px 0 0 var(--blue)}
-.panel{border-top:3px solid #cfe3f3;transition:box-shadow .2s}.panel:hover{box-shadow:0 16px 40px rgba(24,50,75,.12)}
-.panel.sub{border-top:3px solid #bfe8e4;background:linear-gradient(180deg,#f9fcfe,#f3f9fb)}
-.stat:nth-child(1){border-top:4px solid #1769aa}.stat:nth-child(2){border-top:4px solid #17a7a0}.stat:nth-child(3){border-top:4px solid #f0b84b}
-th{background:linear-gradient(180deg,#eef5fb,#e4eef7);color:#35526b}tbody tr:hover td{background:#f5fafd}
-.field input,.field select,.field textarea{border-radius:10px}.field input:focus,.field select:focus,.field textarea:focus{box-shadow:0 0 0 3px #cfe6f7}
-</style>
-<style>
-/* ===== Smart colourful theme ===== */
+.field textarea,textarea.ta{border:1px solid #cbd8e4;border-radius:9px;padding:10px 11px;min-width:0;width:100%;color:var(--ink);background:#fff}
+.hdr3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-bottom:12px}
+.hdr3 .box{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff}
+.sch-title{font-size:20px;font-weight:800;color:var(--navy);margin:6px 0 10px;text-align:center}
+.menu-sel{margin-top:4px;border:1px dashed #9bb7d0;border-radius:8px;padding:6px 8px;background:#f7fafc;font-size:13px}
 body{background:radial-gradient(1100px 500px at 100% -10%,#d9f1ee 0,transparent 60%),radial-gradient(900px 480px at -10% 0,#dbe9fb 0,transparent 55%),linear-gradient(180deg,#f2f7fc,#eef4fa)}
-.top{background:linear-gradient(115deg,#0b2545,#13518f 45%,#12a39a 80%,#f0b84b 135%);position:relative;overflow:hidden}
-.top:after{content:"";position:absolute;right:-60px;top:-80px;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.07)}
-.mark{background:linear-gradient(135deg,#f0b84b,#ff9f43);color:#fff;border:0;box-shadow:0 6px 16px rgba(0,0,0,.2)}
+.top{background:linear-gradient(115deg,#0b2545,#13518f 45%,#12a39a 80%,#f0b84b 135%);position:relative;overflow:hidden;box-shadow:0 8px 28px rgba(18,59,99,.25)}
+.top:after{content:"";position:absolute;right:-60px;top:-80px;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.07);pointer-events:none}
+.top>*{position:relative;z-index:2}
+.mark{background:#fff!important;padding:4px;overflow:hidden;width:62px;height:62px;border-radius:14px;box-shadow:0 6px 16px rgba(0,0,0,.22);border:1.5px solid #cbd5e1}
+.mark svg{width:100%;height:100%;display:block}
 .side{background:linear-gradient(180deg,#fff,#f4fafc);border-top:4px solid #17a7a0;border-radius:18px}
 .nav button{border-radius:12px;font-weight:600;transition:all .18s}
 .nav button .ico{width:28px;height:28px;border-radius:9px;align-items:center;color:#fff;font-size:14px}
@@ -220,15 +205,27 @@ tbody tr:nth-child(even) td{background:#f7fbfd}tbody tr:hover td{background:#e9f
 .lockbox .lk{font-size:46px;width:88px;height:88px;border-radius:26px;margin:0 auto 14px;display:grid;place-items:center;background:linear-gradient(135deg,#1769aa,#17a7a0);box-shadow:0 12px 26px rgba(23,105,170,.3)}
 ::-webkit-scrollbar{height:9px;width:9px}::-webkit-scrollbar-thumb{background:#b9d3e8;border-radius:9px}
 </style>
-<style>.top:after{pointer-events:none}.top>*{position:relative;z-index:2}.mark{background:#fff!important;padding:4px;overflow:hidden;width:56px;height:56px;border-radius:14px}.mark img{width:100%;height:100%;object-fit:contain;display:block}</style>
-<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 </head>
 <body>
 <div class="shell">
   <!-- Top Header Bar -->
   <header class="top">
     <div class="brand">
-      <div class="mark"><img src="data:image/png;base64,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" alt="NWPGCL logo"></div>
+      <div class="mark" aria-hidden="true">
+        <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="North-West Power Generation Company Limited Logo">
+          <rect x="3" y="3" width="194" height="194" rx="18" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+          <!-- Red stylized 'N' ribbon matching NWPGCL mark -->
+          <path d="M36 45 C38 41 42 41 44 45 L66 84 L95 43 C98 39 103 40 105 44 L128 96 C129 99 125 101 123 99 L101 66 C99 63 95 63 93 66 L69 98 C66 102 60 101 58 97 L36 49 C35 47 35 46 36 45 Z" fill="#dc2626"/>
+          <!-- Green stylized 'V/W' check ribbon matching NWPGCL mark -->
+          <path d="M104 38 C106 35 110 35 112 38 L132 76 L158 38 C160 35 164 36 163 40 L136 92 C133 96 128 96 126 91 L104 42 C103 40 103 39 104 38 Z" fill="#059669"/>
+          <!-- Company Typography -->
+          <text x="100" y="128" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="20.5" font-weight="500" fill="#111827" letter-spacing="1.2">NORTH-WEST</text>
+          <text x="100" y="149" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1f2937" letter-spacing="0.8">POWER GENERATION</text>
+          <text x="100" y="168" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1f2937" letter-spacing="0.8">COMPANY LIMITED</text>
+        </svg>
+      </div>
       <div>
         <h1 id="brandTitle">Training &amp; Development</h1>
         <p id="brandOrg">Sirajganj Power Station · North-West Power Generation Company Limited</p>
@@ -479,7 +476,7 @@ tbody tr:nth-child(even) td{background:#f7fbfd}tbody tr:hover td{background:#e9f
           </div>
         </div>
 
-        <!-- NEW FEATURE: Training Received Employees (2 Sides) -->
+        <!-- Training Received Employees (2 Sides) -->
         <div id="receivedView" class="hidden">
           <section class="panel">
             <div class="heading">
@@ -527,7 +524,7 @@ tbody tr:nth-child(even) td{background:#f7fbfd}tbody tr:hover td{background:#e9f
           </section>
         </div>
 
-        <!-- NEW FEATURE: Recommendation for Training (2 Sides) -->
+        <!-- Recommendation for Training (2 Sides) -->
         <div id="recommendView" class="hidden">
           <div class="tabs"><button type="button" id="recTabFilter" class="sel" onclick="setRecTab('filter')">Recommendation &amp; Selection</button><button type="button" id="recTabView" onclick="setRecTab('view')">Selected Employees (View Page)</button></div>
           <section class="panel" id="recMainSec">
@@ -549,7 +546,7 @@ tbody tr:nth-child(even) td{background:#f7fbfd}tbody tr:hover td{background:#e9f
                   <button type="button" class="primary" onclick="generateRecommendations()">Generate</button>
                   <button type="button" class="danger" onclick="resetRecommendations()">Reset</button>
                 </div>
-                <p class="small muted" style="margin-top:10px">Unticked: only employees with zero training records. Ticked: also those with exactly 1 training.</p>
+                <p class="small muted" style="margin-top:10px">Unticked: only employees with zero training records. Ticked: also those with matching training counts.</p>
               </div>
               <div class="panel sub">
                 <div class="row" style="justify-content:space-between;margin-bottom:10px">
@@ -577,7 +574,7 @@ tbody tr:nth-child(even) td{background:#f7fbfd}tbody tr:hover td{background:#e9f
           </section>
         </div>
 
-        <!-- NEW FEATURE: New Training (Schedule, Nomination, Estimation - Each 2 Sides) -->
+        <!-- New Training (Schedule, Nomination, Estimation) -->
         <div id="newTrainingView" class="hidden">
           <div class="tabs">
             <button type="button" id="ntTabSchedule" class="sel" onclick="setNewTrainingTab('schedule')">Schedule</button>
@@ -608,7 +605,7 @@ tbody tr:nth-child(even) td{background:#f7fbfd}tbody tr:hover td{background:#e9f
                 <h3>Add Schedule Row</h3>
                 <div class="grid2">
                   <div class="field"><label>Date</label><input type="date" id="schDate"></div>
-                                    <div class="field"><label>Session</label><select id="schSessionSel"><option value="">--</option><option>Session 1</option><option>Session 2</option><option>Session 3</option><option>Session 4</option><option>Session 5</option><option>Session 6</option><option>Session 7</option><option>Session 8</option><option>Session 9</option><option>Session 10</option><option>Session 11</option><option>Session 12</option><option>Session 13</option><option>Session 14</option><option>Session 15</option><option>Session 16</option><option>Session 17</option><option>Session 18</option><option>Session 19</option><option>Session 20</option><option>Session 21</option><option>Session 22</option><option>Session 23</option><option>Session 24</option><option>Session 25</option><option>Session 26</option><option>Session 27</option><option>Session 28</option><option>Session 29</option><option>Session 30</option><option>Session 31</option><option>Session 32</option><option>Session 33</option><option>Session 34</option><option>Session 35</option></select></div>
+                  <div class="field"><label>Session</label><select id="schSessionSel"><option value="">--</option><option>Session 1</option><option>Session 2</option><option>Session 3</option><option>Session 4</option><option>Session 5</option><option>Session 6</option><option>Session 7</option><option>Session 8</option><option>Session 9</option><option>Session 10</option><option>Session 11</option><option>Session 12</option><option>Session 13</option><option>Session 14</option><option>Session 15</option><option>Session 16</option><option>Session 17</option><option>Session 18</option><option>Session 19</option><option>Session 20</option><option>Session 21</option><option>Session 22</option><option>Session 23</option><option>Session 24</option><option>Session 25</option><option>Session 26</option><option>Session 27</option><option>Session 28</option><option>Session 29</option><option>Session 30</option><option>Session 31</option><option>Session 32</option><option>Session 33</option><option>Session 34</option><option>Session 35</option></select></div>
                   <div class="field"><label>Start Time</label><input type="time" id="schStart"></div>
                   <div class="field"><label>End Time</label><input type="time" id="schEnd"></div>
                   <div class="field"><label>Topic Name</label><select id="schTopic"></select></div>
@@ -720,7 +717,7 @@ tbody tr:nth-child(even) td{background:#f7fbfd}tbody tr:hover td{background:#e9f
           </section>
         </div>
 
-        <!-- NEW FEATURE: Release View (2 Sides) -->
+        <!-- Release View (2 Sides) -->
         <div id="releaseView" class="hidden">
           <section class="panel">
             <div class="heading">
@@ -748,7 +745,7 @@ tbody tr:nth-child(even) td{background:#f7fbfd}tbody tr:hover td{background:#e9f
           </section>
         </div>
 
-        <!-- NEW FEATURE: Certificate View (2 Sides) -->
+        <!-- Certificate View (2 Sides) -->
         <div id="certificateView" class="hidden">
           <section class="panel">
             <div class="heading">
@@ -776,7 +773,7 @@ tbody tr:nth-child(even) td{background:#f7fbfd}tbody tr:hover td{background:#e9f
           </section>
         </div>
 
-        <!-- NEW FEATURE: Feedback View (3 Sides) -->
+        <!-- Feedback View (3 Sides) -->
         <div id="feedbackView" class="hidden">
           <div class="tabs">
             <button type="button" id="fbTabS1" class="sel" onclick="setFeedbackSide(1)">Side 1: Setup &amp; Format</button>
@@ -887,38 +884,63 @@ tbody tr:nth-child(even) td{background:#f7fbfd}tbody tr:hover td{background:#e9f
           </div>
         </div>
 
-        <!-- NEW FEATURE: Others / Food & Venue (2 Sides) -->
+        <!-- Others / Food & Venue (2 Sides) -->
         <div id="othersView" class="hidden">
           <section class="panel">
             <div class="heading">
-              <div><h3>Others · Food &amp; Hotel/Restaurant Arrangement</h3><p class="small muted">Choose a day (1–7), pick items from the menu, and generate the Word order</p></div>
-              <button type="button" class="primary" onclick="downloadThreeDayFoodWord()">Generate and Download Word File for Food Order</button>
+              <div><h3>অন্যান্য · খাবার ও হোটেল/রেস্টুরেন্ট ব্যবস্থা</h3><p class="small muted">দিন নির্বাচন করুন (১–৭), ৩০টি বাংলা খাবারের মেনু থেকে নির্বাচন করুন এবং অর্ডার Word ফাইল ডাউনলোড করুন</p></div>
+              <button type="button" class="primary" onclick="downloadThreeDayFoodWord()">খাবারের অর্ডার Word ফাইল ডাউনলোড করুন</button>
             </div>
             <div class="two-col">
               <div class="panel sub">
-                <h3>Left Side · Day Entry</h3>
-                <div class="field"><label>Day</label>
+                <h3>বাম পাশ · দিনভিত্তিক খাবারের তথ্য এন্ট্রি</h3>
+                <div class="field"><label>দিন নির্বাচন করুন</label>
                   <select id="othDaySelect" onchange="loadFoodDayToForm(Number(this.value))">
-                    <option value="1">Day 1</option><option value="2">Day 2</option><option value="3">Day 3</option><option value="4">Day 4</option><option value="5">Day 5</option><option value="6">Day 6</option><option value="7">Day 7</option>
+                    <option value="1">দিন ১ (Day 1)</option>
+                    <option value="2">দিন ২ (Day 2)</option>
+                    <option value="3">দিন ৩ (Day 3)</option>
+                    <option value="4">দিন ৪ (Day 4)</option>
+                    <option value="5">দিন ৫ (Day 5)</option>
+                    <option value="6">দিন ৬ (Day 6)</option>
+                    <option value="7">দিন ৭ (Day 7)</option>
                   </select>
                 </div>
                 <div class="grid2">
-                  <div class="field"><label>Breakfast</label><input id="othBreakfast"></div>
-                  <div class="field"><label>Lunch</label><input id="othLunch"></div>
-                  <div class="field"><label>Snacks</label><input id="othSnacks"></div>
-                  <div class="field"><label>Others</label><input id="othOtherItem"></div>
+                  <div class="field">
+                    <label>সকালের নাস্তা (Breakfast)</label>
+                    <input id="othBreakfast" placeholder="লিখুন অথবা মেনু থেকে বাছাই করুন">
+                    <select id="othBreakfastMenu" class="menu-sel" onchange="applyMenuSelection('othBreakfast', this)"></select>
+                  </div>
+                  <div class="field">
+                    <label>দুপুরের খাবার (Lunch)</label>
+                    <input id="othLunch" placeholder="লিখুন অথবা মেনু থেকে বাছাই করুন">
+                    <select id="othLunchMenu" class="menu-sel" onchange="applyMenuSelection('othLunch', this)"></select>
+                  </div>
+                  <div class="field">
+                    <label>বিকালের নাস্তা (Snacks)</label>
+                    <input id="othSnacks" placeholder="লিখুন অথবা মেনু থেকে বাছাই করুন">
+                    <select id="othSnacksMenu" class="menu-sel" onchange="applyMenuSelection('othSnacks', this)"></select>
+                  </div>
+                  <div class="field">
+                    <label>অন্যান্য খাবার (Others)</label>
+                    <input id="othOtherItem" placeholder="লিখুন অথবা মেনু থেকে বাছাই করুন">
+                    <select id="othOtherMenu" class="menu-sel" onchange="applyMenuSelection('othOtherItem', this)"></select>
+                  </div>
                 </div>
-                <div class="field"><label>Number of Order</label><input id="othOrderNo" placeholder="Order No."></div>
-                <div class="field"><label>Assigned Hotel or Restaurant</label><input id="othHotel" placeholder="Hotel / Restaurant name"></div>
-                <div class="field"><label>Menu Slot 30 · Custom / Additional Item</label>
-                  <div class="row"><input id="othCustom" placeholder="Type a custom item" style="flex:1"><button type="button" class="soft" onclick="saveCustomMenuItem()">Save Slot 30</button></div>
+                <div class="grid2">
+                  <div class="field"><label>অর্ডার নম্বর (Number of Order)</label><input id="othOrderNo" placeholder="অর্ডার নং লিখুন"></div>
+                  <div class="field"><label>দায়িত্বপ্রাপ্ত স্টাফের নাম (Assigned Staff Name)</label><input id="othAssignedStaff" placeholder="দায়িত্বপ্রাপ্ত স্টাফের নাম লিখুন"></div>
                 </div>
-                <button type="button" class="primary" onclick="saveFoodDay()">Save Day</button>
+                <div class="field"><label>নির্ধারিত হোটেল বা রেস্টুরেন্ট (Assigned Hotel or Restaurant)</label><input id="othHotel" placeholder="হোটেল বা রেস্টুরেন্টের নাম লিখুন"></div>
+                <div class="field"><label>মেনু স্লট ৩০ · কাস্টম / অতিরিক্ত আইটেম</label>
+                  <div class="row"><input id="othCustom" placeholder="কাস্টম খাবারের নাম লিখুন" style="flex:1"><button type="button" class="soft" onclick="saveCustomMenuItem()">স্লট ৩০ সংরক্ষণ</button></div>
+                </div>
+                <button type="button" class="primary" onclick="saveFoodDay()">দিনের তথ্য সংরক্ষণ করুন</button>
               </div>
               <div class="panel sub">
                 <div class="row" style="justify-content:space-between;margin-bottom:10px">
-                  <h3 style="margin:0">Right Side · Food &amp; Hotel/Restaurant List</h3>
-                  <button type="button" class="soft" onclick="downloadThreeDayFoodWord()">Download Food Order (Word)</button>
+                  <h3 style="margin:0">ডান পাশ · খাবার ও হোটেল/রেস্টুরেন্ট তালিকা</h3>
+                  <button type="button" class="soft" onclick="downloadThreeDayFoodWord()">খাবারের অর্ডার ডাউনলোড (Word)</button>
                 </div>
                 <div id="othList"></div>
               </div>
@@ -1029,7 +1051,7 @@ tbody tr:nth-child(even) td{background:#f7fbfd}tbody tr:hover td{background:#e9f
                   <div class="row">
                     <button type="button" class="soft" onclick="loadExaminerSubmissions()" id="exS2RefreshLiveBtn">Refresh Now</button>
                     <button type="button" class="primary" onclick="downloadSubmissionsExcel()" id="exS2ExcelBtn">Download Result (Excel)</button>
-                    <button type="button" class="primary" onclick="downloadSubmissionsWord()" id="exS2WordBtn">Download Papers &amp; Answer Sheets (Word)</button>
+                    <button type="button" class="primary" onclick="downloadSubmissionsWord()" id="exS2SubWordBtn">Download Papers &amp; Answer Sheets (Word)</button>
                   </div>
                 </div>
                 <div id="exS2SubList" class="table-wrap"></div>
@@ -1121,6 +1143,18 @@ tbody tr:nth-child(even) td{background:#f7fbfd}tbody tr:hover td{background:#e9f
             </div>
             <p class="small muted" id="apiStatus" style="margin-top:12px">Not checked yet</p>
           </section>
+          <section class="panel">
+            <h3>Full Data Backup &amp; Cloud Sync</h3>
+            <p class="muted small">Download a complete JSON backup of Schedule, Nomination, Estimation, Trainers, Release, Certificate, Feedback, and Food data—or restore from a saved backup file anytime.</p>
+            <div class="row">
+              <button type="button" class="primary" onclick="syncExtStateToCloud()">Sync Workspace to Cloudflare Now</button>
+              <button type="button" class="soft" onclick="downloadFullJsonBackup()">Download Full Backup (.json)</button>
+              <label class="ghost" style="display:inline-flex;align-items:center;gap:6px;padding:10px 15px;border-radius:10px;font-weight:700;cursor:pointer">
+                Restore Backup (.json)
+                <input type="file" accept=".json" class="hidden" onchange="restoreFullJsonBackup(event)">
+              </label>
+            </div>
+          </section>
         </div>
       </main>
     </div>
@@ -1178,6 +1212,7 @@ tbody tr:nth-child(even) td{background:#f7fbfd}tbody tr:hover td{background:#e9f
   </div>
 </div>
 
+<!-- Forgot Password Modal -->
 <div class="modal hidden" id="forgotModal" role="dialog" aria-modal="true"><div class="modalbox">
   <div class="row" style="justify-content:space-between;margin-bottom:6px"><h2>Forgot Password</h2><button type="button" class="ghost" onclick="closeModal('forgotModal')">✕</button></div>
   <p>Reset an administrator password using the one-time Setup Key held as a Cloudflare Worker secret.</p>
@@ -1188,6 +1223,7 @@ tbody tr:nth-child(even) td{background:#f7fbfd}tbody tr:hover td{background:#e9f
     <div class="field"><label>New Password (min 12 characters)</label><input id="fpPass" type="password" autocomplete="new-password" minlength="12" required></div>
     <button type="submit" class="primary" style="width:100%">Reset Password</button>
   </form></div></div>
+
 <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
 <script>
@@ -1270,7 +1306,7 @@ function defaultExtState() {
         }
       ]
     },
-    foodDays: Object.fromEntries([1, 2, 3, 4, 5, 6, 7].map(d => [d, { day: d, breakfast: '', lunch: '', snacks: '', others: '', hotel: '' }]))
+    foodDays: Object.fromEntries([1, 2, 3, 4, 5, 6, 7].map(d => [d, { day: d, breakfast: '', lunch: '', snacks: '', others: '', hotel: '', assignedStaff: '' }]))
   };
 }
 
@@ -1299,8 +1335,100 @@ function loadExtState() {
 }
 
 let extData = loadExtState();
+let extSyncTimer = null;
+
 function saveExtState() {
   localStorage.setItem(EXT_STORE_KEY, JSON.stringify(extData));
+  if (!useLocalStore && currentAdmin) {
+    clearTimeout(extSyncTimer);
+    extSyncTimer = setTimeout(() => {
+      syncExtStateToCloud(true);
+    }, 600);
+  }
+}
+
+async function syncExtStateToCloud(silent = false) {
+  if (useLocalStore) {
+    if (!silent) toast('Currently in Browser Workspace mode.');
+    return;
+  }
+  if (!currentAdmin) {
+    if (!silent) toast('Admin login required to sync to Cloudflare.');
+    return;
+  }
+  try {
+    await api('/api/ext-state', {
+      method: 'PUT',
+      body: JSON.stringify({ data: extData })
+    });
+    if (!silent) toast(tx('ক্লাউড ডেটাবেসে সংরক্ষিত হয়েছে!', 'Synced to Cloudflare D1 database!'));
+  } catch (e) {
+    if (!silent) toast('Cloud sync warning: ' + e.message);
+  }
+}
+
+async function loadExtStateFromCloud() {
+  if (useLocalStore || !API) return;
+  try {
+    const res = await api('/api/ext-state');
+    if (res && res.data && typeof res.data === 'object') {
+      const base = defaultExtState();
+      extData = {
+        ...base,
+        ...res.data,
+        formats: { ...base.formats, ...(res.data.formats || {}) },
+        feedback: {
+          ...base.feedback,
+          ...(res.data.feedback || {}),
+          ticks: { ...base.feedback.ticks, ...((res.data.feedback && res.data.feedback.ticks) || {}) },
+          questions: Array.isArray(res.data.feedback?.questions) ? res.data.feedback.questions : base.feedback.questions
+        },
+        foodDays: Object.fromEntries([1, 2, 3, 4, 5, 6, 7].map(d => [d, { ...base.foodDays[d], ...((res.data.foodDays && res.data.foodDays[d]) || {}) }])),
+        schedHeader: { ...base.schedHeader, ...(res.data.schedHeader || {}) }
+      };
+      localStorage.setItem(EXT_STORE_KEY, JSON.stringify(extData));
+    }
+  } catch {}
+}
+
+function downloadFullJsonBackup() {
+  const payload = {
+    exportedAt: new Date().toISOString(),
+    localDb: loadLocalDb(),
+    workspace: extData
+  };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `SPS_Training_Full_Backup_${new Date().toISOString().slice(0, 10)}.json`;
+  a.click();
+  URL.revokeObjectURL(a.href);
+  toast(tx('সম্পূর্ণ ব্যাকআপ ডাউনলোড হয়েছে!', 'Full JSON backup downloaded!'));
+}
+
+function restoreFullJsonBackup(event) {
+  const file = event.target.files?.[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = async () => {
+    try {
+      const parsed = JSON.parse(String(reader.result || '{}'));
+      if (parsed.workspace) {
+        extData = { ...defaultExtState(), ...parsed.workspace };
+        saveExtState();
+      }
+      if (parsed.localDb && useLocalStore) {
+        saveLocalDb(parsed.localDb);
+      }
+      await syncExtStateToCloud(true);
+      toast(tx('ব্যাকআপ সফলভাবে রিস্টোর হয়েছে!', 'Backup restored successfully!'));
+      showPage(currentPage);
+    } catch {
+      toast('Invalid backup JSON file.');
+    }
+  };
+  reader.readAsText(file);
+  event.target.value = '';
 }
 
 function loadLocalDb() {
@@ -1912,6 +2040,7 @@ async function refreshState() {
   updateModeBadge();
   try {
     state = await api('/api/state');
+    await loadExtStateFromCloud();
     renderYears();
     document.getElementById('statYears').textContent = (state.fiscalYears || []).length;
     document.getElementById('statStatus').textContent = useLocalStore ? t('localMode') : t('connected');
@@ -1937,7 +2066,8 @@ async function login() {
     token = d.token;
     sessionStorage.setItem('sps_td_token', token);
     currentAdmin = d.admin;
-    localStorage.setItem('sps_td_admin_ready', '1'); applyAuthButtons();
+    localStorage.setItem('sps_td_admin_ready', '1');
+    applyAuthButtons();
     closeModal('loginModal');
     document.getElementById('loginPass').value = '';
     await refreshAuth();
@@ -2127,7 +2257,8 @@ function applySideAccess() {
 function showPage(id) {
   const lock = document.getElementById('lockView');
   if (!currentAdmin && !OPEN_PAGES.includes(id)) {
-    currentPage = id; stopExLivePoll();
+    currentPage = id;
+    stopExLivePoll();
     ALL_VIEWS.forEach(x => { const el = document.getElementById(x); if (el) el.classList.add('hidden'); });
     lock.classList.remove('hidden');
     const mod = modules.find(m => m[0] === id);
@@ -2146,11 +2277,7 @@ function showPageCore(id) {
   currentPage = id;
   stopExLivePoll();
   applyEmployeeLabels();
-  [
-    'dashboardView', 'moduleView', 'employeesView', 'fiscalView', 'adminsView',
-    'settingsView', 'calendarView', 'examView', 'receivedView', 'recommendView',
-    'newTrainingView', 'trainersView', 'releaseView', 'certificateView', 'feedbackView', 'othersView'
-  ].forEach(x => {
+  ALL_VIEWS.forEach(x => {
     const el = document.getElementById(x);
     if (el) el.classList.add('hidden');
   });
@@ -4056,7 +4183,7 @@ async function submitExamineePaper(auto = false) {
   } catch (e) { toast(e.message); }
 }
 
-/* ===== NEW MODULES: Received, Recommend, New Training, Release, Certificate, Feedback, Others ===== */
+/* ===== Extended Modules ===== */
 let activeNtTab = 'schedule';
 let activeFbSide = 1;
 let editingFbQId = null;
@@ -4188,17 +4315,15 @@ function downloadReceivedExcel() {
 
 /* 2. Recommendation for Training */
 function renderRecommendPage() {
-  populateExamDeptUnitDropdowns(['recEmpDept'], ['recEmpUnit']);
   const root = document.getElementById('recList');
   const list = extData.recommendations || [];
   if (!list.length) {
     root.innerHTML = '<div class="empty">No recommended employees yet.</div>';
     return;
   }
-  root.innerHTML = `<table><thead><tr><th>#</th><th>Training</th><th>Name</th><th>Designation</th><th>Department</th><th>Unit</th><th>Remarks</th><th>Action</th></tr></thead><tbody>
+  root.innerHTML = `<table><thead><tr><th>#</th><th>Name</th><th>Designation</th><th>Department</th><th>Unit</th><th>Remarks</th><th>Action</th></tr></thead><tbody>
     ${list.map((r, i) => `<tr>
       <td>${i + 1}</td>
-      <td>${escapeHtml(r.trainingTitle)}</td>
       <td>${escapeHtml(r.name)}</td>
       <td>${escapeHtml(r.designation)}</td>
       <td>${escapeHtml(localizeDeptName(r.department))}</td>
@@ -4207,21 +4332,6 @@ function renderRecommendPage() {
       <td><button type="button" class="danger" onclick="deleteRecommendation('${escapeAttr(r.id)}')">Delete</button></td>
     </tr>`).join('')}
   </tbody></table>`;
-}
-
-function saveRecommendation() {
-  if (!requireAdminAction()) return;
-  const trainingTitle = document.getElementById('recTrainingTitle').value.trim();
-  const name = document.getElementById('recEmpName').value.trim();
-  const designation = document.getElementById('recEmpDesig').value.trim();
-  const department = document.getElementById('recEmpDept').value;
-  const unit = document.getElementById('recEmpUnit').value;
-  const note = document.getElementById('recNote').value.trim();
-  if (!name) { toast(tx('কর্মচারীর নাম দিন।', 'Employee name is required.')); return; }
-  extData.recommendations.push({ id: 'rec-' + Date.now(), trainingTitle, name, designation, department, unit, note });
-  saveExtState();
-  renderRecommendPage();
-  toast(tx('সুপারিশ সংরক্ষিত হয়েছে।', 'Recommendation saved.'));
 }
 
 function deleteRecommendation(id) {
@@ -4235,14 +4345,17 @@ function deleteRecommendation(id) {
 function resetRecommendations() {
   if (!requireAdminAction()) return;
   extData.recommendations = [];
+  recCandidates = [];
+  recPicked.clear();
   saveExtState();
   renderRecommendPage();
+  renderRecCandidates();
   toast(tx('রিসেট সম্পন্ন হয়েছে।', 'Recommendations reset.'));
 }
 
 function downloadRecommendExcel() {
-  const rows = (extData.recommendations || []).map((r, i) => [i + 1, r.trainingTitle, r.name, r.designation, r.department, r.unit, r.note || '']);
-  exportCsvDownload('Training_Recommendations.csv', ['SL', 'Training Title', 'Name', 'Designation', 'Department', 'Unit', 'Remarks'], rows);
+  const rows = (extData.recommendations || []).map((r, i) => [i + 1, r.name, r.designation, r.department, r.unit, r.note || '']);
+  exportCsvDownload('Training_Recommendations.csv', ['SL', 'Name', 'Designation', 'Department', 'Unit', 'Remarks'], rows);
 }
 
 /* 3. New Training (Schedule, Nomination, Estimation) */
@@ -4256,7 +4369,7 @@ function setNewTrainingTab(tab) {
   document.getElementById('ntNominationPane').classList.toggle('hidden', tab !== 'nomination');
   document.getElementById('ntEstimationPane').classList.toggle('hidden', tab !== 'estimation');
   if (tab === 'schedule') renderScheduleList();
-  if (tab === 'nomination') { populateExamDeptUnitDropdowns(['ntNomDept'], ['ntNomUnit']); renderNominationList(); }
+  if (tab === 'nomination') renderNominationList();
   if (tab === 'estimation') renderEstimationList();
 }
 
@@ -4276,7 +4389,6 @@ function resetScheduleSessions() {
   toast(tx('শিডিউল রিসেট হয়েছে।', 'Schedule reset.'));
 }
 
-/* Nomination */
 function deleteNominee(id) {
   if (!requireAdminAction()) return;
   extData.nominations = (extData.nominations || []).filter(n => n.id !== id);
@@ -4293,7 +4405,6 @@ function resetNominations() {
   toast(tx('নমিনেশন রিসেট হয়েছে।', 'Nominations reset.'));
 }
 
-/* Estimation */
 function generateDesignationEstimation() {
   if (!requireAdminAction()) return;
   const desig = document.getElementById('ntEstDesig').value.trim();
@@ -4312,12 +4423,11 @@ function saveEstimationRow() {
   const item = document.getElementById('ntEstItem').value.trim() || 'Training Cost';
   const unitCost = Math.max(0, Number(document.getElementById('ntEstAmount').value) || 0);
   const amount = count * unitCost;
-  const program = document.getElementById('ntEstCalCourse').value || '';
-  if (!designation) { toast(tx('পদবি লিখুন।', 'Designation is required.')); return; }
-  extData.estimations.push({ id: 'est-' + Date.now(), designation, count, item, amount, unitCost, program });
+  if (!designation && !item) { toast(tx('পদবি বা খরচের খাত দিন।', 'Enter Designation or Cost Head.')); return; }
+  extData.estimations.push({ id: 'est-' + Date.now(), designation, count, item, amount });
   saveExtState();
   renderEstimationList();
-  toast(tx('এস্টিমেশন সংরক্ষিত হয়েছে।', 'Estimation row saved.'));
+  toast(tx('এস্টিমেশন সংরক্ষিত হয়েছে।', 'Estimation item saved.'));
 }
 
 function deleteEstimationRow(id) {
@@ -4332,82 +4442,149 @@ function renderEstimationList() {
   const root = document.getElementById('ntEstList');
   const list = extData.estimations || [];
   if (!list.length) {
-    root.innerHTML = '<div class="empty">No estimation entries yet.</div>';
+    root.innerHTML = '<div class="empty">No estimation items added yet.</div>';
     return;
   }
-  const total = list.reduce((sum, r) => sum + (Number(r.amount) || 0), 0);
-  root.innerHTML = `<table><thead><tr><th>#</th><th>Designation</th><th>Session</th><th>Cost Item</th><th>Amount (BDT)</th><th>Action</th></tr></thead><tbody>
+  const total = list.reduce((acc, r) => acc + (Number(r.amount) || 0), 0);
+  root.innerHTML = `<table><thead><tr><th>#</th><th>Designation</th><th>Session</th><th>Cost Head / Item</th><th>Amount (BDT)</th><th>Action</th></tr></thead><tbody>
     ${list.map((r, i) => `<tr>
       <td>${i + 1}</td>
-      <td>${escapeHtml(r.designation)}</td>
-      <td>${r.count}</td>
+      <td>${escapeHtml(r.designation || '—')}</td>
+      <td>${escapeHtml(r.count)}</td>
       <td>${escapeHtml(r.item)}</td>
       <td>${Number(r.amount || 0).toLocaleString()}</td>
       <td><button type="button" class="danger" onclick="deleteEstimationRow('${escapeAttr(r.id)}')">Delete</button></td>
     </tr>`).join('')}
-    <tr><td colspan="4"><strong>Total Estimated Cost</strong></td><td colspan="2"><strong>${total.toLocaleString()} BDT</strong></td></tr>
+    <tr><td colspan="4" style="text-align:right;font-weight:800">Total Estimated Cost (BDT)</td><td style="font-weight:800">${total.toLocaleString()}</td><td></td></tr>
   </tbody></table>`;
 }
 
 function downloadEstimationExcel() {
-  const rows = (extData.estimations || []).map((r, i) => [i + 1, r.designation, r.count, r.item, r.amount]);
-  exportCsvDownload('Training_Estimation.csv', ['SL', 'Designation', 'Session', 'Cost Item', 'Amount (BDT)'], rows);
+  const rows = (extData.estimations || []).map((r, i) => [i + 1, r.designation || '', r.count, r.item, r.amount]);
+  exportCsvDownload('Training_Cost_Estimation.csv', ['SL', 'Designation', 'Session', 'Cost Head / Item', 'Amount (BDT)'], rows);
 }
 
 function downloadEstimationWord() {
-  const rows = (extData.estimations || []).map((r, i) => `<tr><td>${i + 1}</td><td>${escapeHtml(r.designation)}</td><td>${r.count}</td><td>${escapeHtml(r.item)}</td><td>${Number(r.amount || 0).toLocaleString()}</td></tr>`).join('');
-  downloadDocFile('Training_Estimation.doc', 'Training Cost Estimation', `<table><thead><tr><th>#</th><th>Designation</th><th>Session</th><th>Cost Item</th><th>Amount (BDT)</th></tr></thead><tbody>${rows}</tbody></table>`);
+  const list = extData.estimations || [];
+  const total = list.reduce((acc, r) => acc + (Number(r.amount) || 0), 0);
+  const body = `<table><thead><tr><th>SL</th><th>Designation</th><th>Session</th><th>Cost Head / Item</th><th>Amount (BDT)</th></tr></thead><tbody>
+    ${list.map((r, i) => `<tr><td>${i + 1}</td><td>${escapeHtml(r.designation || '—')}</td><td>${escapeHtml(r.count)}</td><td>${escapeHtml(r.item)}</td><td>${Number(r.amount || 0).toLocaleString()}</td></tr>`).join('')}
+    <tr><td colspan="4" style="text-align:right"><strong>Total Estimated Cost (BDT)</strong></td><td><strong>${total.toLocaleString()}</strong></td></tr>
+  </tbody></table>`;
+  downloadDocFile('Training_Cost_Estimation.doc', 'Training Cost Estimation', body);
 }
 
-/* 4. Release */
-/* 5. Certificate */
-/* 6. Feedback (3 Sides) */
-function setFeedbackSide(n) {
-  if (!currentAdmin) n = 3;
-  activeFbSide = n;
-  [1, 2, 3].forEach(i => {
-    document.getElementById('fbTabS' + i).classList.toggle('sel', i === n);
-    document.getElementById('fbSide' + i + 'Pane').classList.toggle('hidden', i !== n);
-  });
-  document.getElementById('fbSetupNotes').value = extData.feedback.notes || '';
-  renderFeedbackExaminer();
-  renderFeedbackExaminee();
+/* 4. Release & Certificate */
+function renderReleasePage() {
+  fillRelCertSelects();
+  renderReleaseList();
 }
 
-function generateFeedbackFromSchedule() {
-  if (!requireAdminAction()) return;
-  const scheds = extData.schedules || [];
-  if (!scheds.length) {
-    toast(tx('শিডিউলে কোনো সেশন নেই।', 'No sessions in Schedule yet.'));
+function renderReleaseList() {
+  const root = document.getElementById('relList');
+  const list = extData.releases || [];
+  if (!list.length) {
+    root.innerHTML = '<div class="empty">No release records yet.</div>';
     return;
   }
-  const generated = scheds.map((s, idx) => ({
-    id: 'fbq-sch-' + Date.now() + '-' + idx,
-    questionText: `Feedback on "${s.topic}" (${s.trainer || 'Trainer'})`,
-    optionA: 'Excellent',
-    optionB: 'Good',
-    optionC: 'Satisfactory',
-    optionD: 'Needs Improvement',
-    correctOption: 'A'
-  }));
-  extData.feedback.questions = generated;
-  extData.feedback.notes = scheds.map((s, i) => `${i + 1}. ${s.topic} (${s.time || ''})`).join('\n');
+  root.innerHTML = `<table><thead><tr><th>#</th><th>Name</th><th>Designation</th><th>Department</th><th>Unit</th><th>Release Date</th><th>Action</th></tr></thead><tbody>
+    ${list.map((r, i) => `<tr>
+      <td>${i + 1}</td>
+      <td>${escapeHtml(r.name)}</td>
+      <td>${escapeHtml(r.designation)}</td>
+      <td>${escapeHtml(localizeDeptName(r.department))}</td>
+      <td>${escapeHtml(localizeUnitName(r.unit))}</td>
+      <td>${escapeHtml(r.date || '—')}</td>
+      <td><button type="button" class="danger" onclick="deleteReleaseItem('${escapeAttr(r.id)}')">Delete</button></td>
+    </tr>`).join('')}
+  </tbody></table>`;
+}
+
+function deleteReleaseItem(id) {
+  if (!requireAdminAction()) return;
+  extData.releases = (extData.releases || []).filter(r => r.id !== id);
   saveExtState();
-  document.getElementById('fbSetupNotes').value = extData.feedback.notes;
-  renderFeedbackExaminer();
-  renderFeedbackExaminee();
-  toast(tx('শিডিউল থেকে ফিডব্যাক প্রশ্ন তৈরি হয়েছে।', 'Generated feedback questions from Schedule.'));
+  renderReleaseList();
+  toast(tx('মুছে ফেলা হয়েছে।', 'Release record deleted.'));
+}
+
+function downloadReleaseExcel() {
+  const rows = (extData.releases || []).map((r, i) => [i + 1, r.name, r.designation, r.department, r.unit, r.date || '']);
+  exportCsvDownload('Training_Release_List.csv', ['SL', 'Name', 'Designation', 'Department', 'Unit', 'Release Date'], rows);
+}
+
+function renderCertificatePage() {
+  fillRelCertSelects();
+  renderCertificateList();
+}
+
+function renderCertificateList() {
+  const root = document.getElementById('certList');
+  const list = extData.certificates || [];
+  if (!list.length) {
+    root.innerHTML = '<div class="empty">No certificate records yet.</div>';
+    return;
+  }
+  root.innerHTML = `<table><thead><tr><th>#</th><th>Certificate No.</th><th>Name</th><th>Designation</th><th>Issue Date</th><th>Action</th></tr></thead><tbody>
+    ${list.map((c, i) => `<tr>
+      <td>${i + 1}</td>
+      <td>${escapeHtml(c.certNo)}</td>
+      <td>${escapeHtml(c.name)}</td>
+      <td>${escapeHtml(c.designation)}</td>
+      <td>${escapeHtml(c.date || '—')}</td>
+      <td><button type="button" class="danger" onclick="deleteCertificateItem('${escapeAttr(c.id)}')">Delete</button></td>
+    </tr>`).join('')}
+  </tbody></table>`;
+}
+
+function deleteCertificateItem(id) {
+  if (!requireAdminAction()) return;
+  extData.certificates = (extData.certificates || []).filter(c => c.id !== id);
+  saveExtState();
+  renderCertificateList();
+  toast(tx('মুছে ফেলা হয়েছে।', 'Certificate record deleted.'));
+}
+
+function downloadCertificateExcel() {
+  const rows = (extData.certificates || []).map((c, i) => [i + 1, c.certNo, c.name, c.designation, c.date || '']);
+  exportCsvDownload('Training_Certificates.csv', ['SL', 'Certificate No.', 'Name', 'Designation', 'Issue Date'], rows);
+}
+
+/* 5. Feedback (3 Sides) */
+function setFeedbackSide(side) {
+  if (!currentAdmin && (side === 1 || side === 2)) side = 3;
+  activeFbSide = side;
+  [1, 2, 3].forEach(i => {
+    document.getElementById('fbTabS' + i).classList.toggle('sel', i === side);
+    document.getElementById('fbSide' + i + 'Pane').classList.toggle('hidden', i !== side);
+  });
+  if (side === 1) {
+    document.getElementById('fbSetupNotes').value = extData.feedback.notes || '';
+  } else if (side === 2) {
+    syncFeedbackTickInputs();
+    renderFeedbackExaminerList();
+  } else {
+    renderFeedbackExamineeView();
+  }
 }
 
 function saveFeedbackConfig() {
   if (!requireAdminAction()) return;
   extData.feedback.notes = document.getElementById('fbSetupNotes').value;
   saveExtState();
-  toast(tx('ফিডব্যাক কনফিগারেশন সংরক্ষিত হয়েছে।', 'Feedback configuration saved.'));
+  toast(tx('ফিডব্যাক সেটআপ সংরক্ষিত হয়েছে।', 'Feedback setup saved.'));
+}
+
+function syncFeedbackTickInputs() {
+  const ticks = extData.feedback.ticks || { name: true, designation: true, department: true, unit: true };
+  document.getElementById('fbTickName').checked = !!ticks.name;
+  document.getElementById('fbTickDesig').checked = !!ticks.designation;
+  document.getElementById('fbTickDept').checked = !!ticks.department;
+  document.getElementById('fbTickUnit').checked = !!ticks.unit;
 }
 
 function saveFeedbackTicks() {
-  if (!requireAdminAction()) return;
+  if (!requireAdminAction()) { syncFeedbackTickInputs(); return; }
   extData.feedback.ticks = {
     name: document.getElementById('fbTickName').checked,
     designation: document.getElementById('fbTickDesig').checked,
@@ -4415,7 +4592,7 @@ function saveFeedbackTicks() {
     unit: document.getElementById('fbTickUnit').checked
   };
   saveExtState();
-  renderFeedbackExaminee();
+  toast(tx('পরীক্ষার্থীর তথ্য ফিল্ড আপডেট হয়েছে।', 'Examinee information fields updated.'));
 }
 
 function saveFeedbackQuestion() {
@@ -4427,45 +4604,43 @@ function saveFeedbackQuestion() {
   const optionD = document.getElementById('fbOptD').value.trim();
   const correctOption = document.getElementById('fbCorrectOpt').value;
   if (!questionText || !optionA || !optionB) {
-    toast(tx('প্রশ্ন ও প্রথম দুটি অপশন দিন।', 'Enter Question and at least Options A and B.'));
+    toast(tx('প্রশ্ন এবং অন্তত প্রথম দুটি অপশন লিখুন।', 'Enter Question and at least Options A and B.'));
     return;
   }
   if (editingFbQId) {
     extData.feedback.questions = extData.feedback.questions.map(q => q.id === editingFbQId
       ? { ...q, questionText, optionA, optionB, optionC, optionD, correctOption }
       : q);
+    editingFbQId = null;
   } else {
     extData.feedback.questions.push({ id: 'fbq-' + Date.now(), questionText, optionA, optionB, optionC, optionD, correctOption });
   }
   saveExtState();
   cancelEditFeedbackQuestion();
-  renderFeedbackExaminer();
-  renderFeedbackExaminee();
+  renderFeedbackExaminerList();
   toast(tx('প্রশ্ন সংরক্ষিত হয়েছে।', 'Feedback question saved.'));
 }
 
 function editFeedbackQuestion(id) {
   if (!requireAdminAction()) return;
-  const q = (extData.feedback.questions || []).find(x => x.id === id);
+  const q = (extData.feedback.questions || []).find(item => item.id === id);
   if (!q) return;
-  editingFbQId = id;
-  document.getElementById('fbQFormHeading').textContent = 'Edit Feedback Question';
+  editingFbQId = q.id;
   document.getElementById('fbQText').value = q.questionText;
   document.getElementById('fbOptA').value = q.optionA;
   document.getElementById('fbOptB').value = q.optionB;
   document.getElementById('fbOptC').value = q.optionC || '';
   document.getElementById('fbOptD').value = q.optionD || '';
   document.getElementById('fbCorrectOpt').value = q.correctOption || 'A';
-  document.getElementById('fbSaveQBtn').textContent = 'Update Question';
+  document.getElementById('fbSaveQBtn').textContent = tx('প্রশ্ন আপডেট করুন', 'Update Question');
   document.getElementById('fbCancelQBtn').classList.remove('hidden');
 }
 
 function cancelEditFeedbackQuestion() {
   editingFbQId = null;
-  document.getElementById('fbQFormHeading').textContent = 'Add / Edit Question';
   ['fbQText', 'fbOptA', 'fbOptB', 'fbOptC', 'fbOptD'].forEach(id => document.getElementById(id).value = '');
   document.getElementById('fbCorrectOpt').value = 'A';
-  document.getElementById('fbSaveQBtn').textContent = '+ Add Question';
+  document.getElementById('fbSaveQBtn').textContent = tx('+ প্রশ্ন যোগ করুন', '+ Add Question');
   document.getElementById('fbCancelQBtn').classList.add('hidden');
 }
 
@@ -4473,8 +4648,7 @@ function deleteFeedbackQuestion(id) {
   if (!requireAdminAction()) return;
   extData.feedback.questions = (extData.feedback.questions || []).filter(q => q.id !== id);
   saveExtState();
-  renderFeedbackExaminer();
-  renderFeedbackExaminee();
+  renderFeedbackExaminerList();
   toast(tx('প্রশ্ন মুছে ফেলা হয়েছে।', 'Question deleted.'));
 }
 
@@ -4482,22 +4656,15 @@ function resetFeedbackQuestions() {
   if (!requireAdminAction()) return;
   extData.feedback.questions = [];
   saveExtState();
-  renderFeedbackExaminer();
-  renderFeedbackExaminee();
-  toast(tx('সকল প্রশ্ন রিসেট হয়েছে।', 'Feedback questions reset.'));
+  renderFeedbackExaminerList();
+  toast(tx('সকল ফিডব্যাক প্রশ্ন রিসেট হয়েছে।', 'All feedback questions reset.'));
 }
 
-function renderFeedbackExaminer() {
-  const tks = extData.feedback.ticks || { name: true, designation: true, department: true, unit: true };
-  document.getElementById('fbTickName').checked = !!tks.name;
-  document.getElementById('fbTickDesig').checked = !!tks.designation;
-  document.getElementById('fbTickDept').checked = !!tks.department;
-  document.getElementById('fbTickUnit').checked = !!tks.unit;
-
-  const qs = extData.feedback.questions || [];
+function renderFeedbackExaminerList() {
   const root = document.getElementById('fbExaminerQList');
+  const qs = extData.feedback.questions || [];
   if (!qs.length) {
-    root.innerHTML = '<div class="empty">No feedback questions yet.</div>';
+    root.innerHTML = '<div class="empty">No feedback MCQ questions added yet.</div>';
     return;
   }
   root.innerHTML = `<table><thead><tr><th>#</th><th>Question</th><th>Options</th><th>Answer</th><th>Action</th></tr></thead><tbody>
@@ -4508,24 +4675,54 @@ function renderFeedbackExaminer() {
       <td>${escapeHtml(optCodeLabel(q.correctOption))}</td>
       <td style="white-space:nowrap">
         <button type="button" class="soft" onclick="editFeedbackQuestion('${escapeAttr(q.id)}')">Edit</button>
-        <button type="button" class="danger" style="margin-left:4px" onclick="deleteFeedbackQuestion('${escapeAttr(q.id)}')">Delete</button>
+        <button type="button" class="danger" style="margin-left:5px" onclick="deleteFeedbackQuestion('${escapeAttr(q.id)}')">Delete</button>
       </td>
     </tr>`).join('')}
   </tbody></table>`;
 }
 
-function renderFeedbackExaminee() {
+function downloadFeedbackQuestionsWord() {
+  const qs = extData.feedback.questions || [];
+  const ticks = extData.feedback.ticks || {};
+  const infoLines = [
+    ticks.name ? '<p><strong>Name:</strong> ________________________________________</p>' : '',
+    ticks.designation ? '<p><strong>Designation:</strong> _________________________________</p>' : '',
+    ticks.department ? '<p><strong>Department:</strong> __________________________________</p>' : '',
+    ticks.unit ? '<p><strong>Unit:</strong> ________________________________________</p>' : ''
+  ].filter(Boolean).join('');
+  const body = `<div>${infoLines}</div><hr>` + qs.map((q, i) => `<div style="margin:10px 0">
+    <div><strong>${i + 1}. ${escapeHtml(q.questionText)}</strong></div>
+    <div style="margin-left:18px">
+      <div>ক / A) ${escapeHtml(q.optionA)}</div>
+      <div>খ / B) ${escapeHtml(q.optionB)}</div>
+      ${q.optionC ? `<div>গ / C) ${escapeHtml(q.optionC)}</div>` : ''}
+      ${q.optionD ? `<div>ঘ / D) ${escapeHtml(q.optionD)}</div>` : ''}
+    </div>
+  </div>`).join('');
+  downloadDocFile('Trainee_Feedback_Form.doc', 'Trainee Feedback Assessment Form', body);
+}
+
+function generateFeedbackShareLink() {
+  const url = `${location.origin}${location.pathname}?page=feedback&side=3`;
+  if (navigator.clipboard?.writeText) navigator.clipboard.writeText(url).catch(() => {});
+  const box = document.getElementById('fbShareLinkBox');
+  box.textContent = 'Shareable Examinee Feedback Link: ' + url;
+  box.classList.remove('hidden');
+  toast(tx('শেয়ার লিংক তৈরি ও কপি হয়েছে।', 'Shareable feedback link generated and copied.'));
+}
+
+function renderFeedbackExamineeView() {
+  const ticks = extData.feedback.ticks || { name: true, designation: true, department: true, unit: true };
+  document.getElementById('fbWrapName').classList.toggle('hidden', !ticks.name);
+  document.getElementById('fbWrapDesig').classList.toggle('hidden', !ticks.designation);
+  document.getElementById('fbWrapDept').classList.toggle('hidden', !ticks.department);
+  document.getElementById('fbWrapUnit').classList.toggle('hidden', !ticks.unit);
   populateExamDeptUnitDropdowns(['fbUserDept'], ['fbUserUnit']);
-  const tks = extData.feedback.ticks || { name: true, designation: true, department: true, unit: true };
-  document.getElementById('fbWrapName').classList.toggle('hidden', !tks.name);
-  document.getElementById('fbWrapDesig').classList.toggle('hidden', !tks.designation);
-  document.getElementById('fbWrapDept').classList.toggle('hidden', !tks.department);
-  document.getElementById('fbWrapUnit').classList.toggle('hidden', !tks.unit);
 
   const qs = extData.feedback.questions || [];
   const root = document.getElementById('fbExamineeQArea');
   if (!qs.length) {
-    root.innerHTML = '<div class="empty">No feedback questions configured yet.</div>';
+    root.innerHTML = '<div class="empty">No feedback questions available.</div>';
     return;
   }
   root.innerHTML = qs.map((q, idx) => {
@@ -4539,526 +4736,839 @@ function renderFeedbackExaminee() {
   }).join('');
 }
 
-function downloadFeedbackQuestionsWord() {
-  const qs = extData.feedback.questions || [];
-  const tks = extData.feedback.ticks || { name: true, designation: true, department: true, unit: true };
-  const infoLines = [
-    tks.name ? '<strong>Name:</strong> ___________________________' : '',
-    tks.designation ? '<strong>Designation:</strong> ___________________________' : '',
-    tks.department ? '<strong>Department:</strong> ___________________________' : '',
-    tks.unit ? '<strong>Unit:</strong> ___________________________' : ''
-  ].filter(Boolean).join(' &nbsp;&nbsp; ');
-
-  const qHtml = qs.map((q, i) => `<div style="margin:10px 0">
-    <div><strong>${i + 1}. ${escapeHtml(q.questionText)}</strong></div>
-    <div style="margin-left:18px">
-      <div>ক) ${escapeHtml(q.optionA)}</div>
-      <div>খ) ${escapeHtml(q.optionB)}</div>
-      ${q.optionC ? `<div>গ) ${escapeHtml(q.optionC)}</div>` : ''}
-      ${q.optionD ? `<div>ঘ) ${escapeHtml(q.optionD)}</div>` : ''}
-    </div>
-  </div>`).join('');
-
-  downloadDocFile('Trainee_Feedback_Questions.doc', 'Training Feedback & Assessment Questions', `<p>${infoLines}</p><hr>${qHtml}`);
-  if (currentAdmin) {
-    toast(tx('প্রশ্ন Word-এ ডাউনলোড হয়েছে এবং Release প্রস্তুত।', 'Questions exported to Word & Release flow ready.'));
-  }
-}
-
-function generateFeedbackShareLink() {
-  const url = `${location.origin}${location.pathname}?module=feedback&side=3`;
-  const box = document.getElementById('fbShareLinkBox');
-  box.textContent = 'Shareable Exam / Feedback Link: ' + url;
-  box.classList.remove('hidden');
-  if (navigator.clipboard?.writeText) navigator.clipboard.writeText(url).catch(() => {});
-  toast(tx('শেয়ার লিংক তৈরি ও কপি হয়েছে!', 'Shareable link generated and copied!'));
-}
-
-let fbLastResult = null;
-function fbResultHtml() {
-  const r = fbLastResult, qs = extData.feedback.questions || [], tks = extData.feedback.ticks || {};
-  const info = [tks.name !== false && ['Name', r.name], tks.designation !== false && ['Designation', r.designation], tks.department !== false && ['Department', r.department], tks.unit !== false && ['Unit', r.unit]].filter(Boolean)
-    .map(x => `<strong>${x[0]}:</strong> ${escapeHtml(x[1] || '')}`).join(' &nbsp;&nbsp; ');
-  const lab = { A: 'ক', B: 'খ', C: 'গ', D: 'ঘ' };
-  const body = qs.map((q, i) => `<div style="margin:10px 0"><div><strong>${i + 1}. ${escapeHtml(q.questionText)}</strong></div><div style="margin-left:18px">${['A', 'B', 'C', 'D'].filter(k => q['option' + k]).map(k => {
-    const sel = r.answers[q.id] === k, cor = q.correctOption === k;
-    return `<div style="${sel ? 'font-weight:bold;' : ''}">${sel ? '☑' : '☐'} ${lab[k]}) ${escapeHtml(q['option' + k])}${cor ? ' ✔' : ''}${sel && !cor ? ' ✘' : ''}</div>`;
-  }).join('')}</div></div>`).join('');
-  return `<p>${info}</p><p><strong>Date:</strong> ${escapeHtml(r.at)} &nbsp;&nbsp; <strong>Matched Key Score:</strong> ${r.correct} / ${r.total}</p><hr>${body}`;
-}
-function printFeedbackResult() {
-  if (!fbLastResult) { toast(tx('আগে ফিডব্যাক জমা দিন।', 'Submit the feedback first.')); return; }
-  const f = document.createElement('iframe');
-  f.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0';
-  document.body.appendChild(f);
-  f.contentDocument.open();
-  f.contentDocument.write('<html><head><meta charset="utf-8"><title>Feedback Result</title><style>body{font-family:Arial,"Nirmala UI",sans-serif;padding:24px;color:#111}h2{text-align:center;color:#12456f}</style></head><body><h2>Training Feedback &amp; Assessment — Result</h2>' + fbResultHtml() + '</body></html>');
-  f.contentDocument.close();
-  setTimeout(() => { f.contentWindow.focus(); f.contentWindow.print(); setTimeout(() => f.remove(), 1500); }, 300);
-}
-function downloadFeedbackFormWord() {
-  if (!fbLastResult) { toast(tx('আগে ফিডব্যাক জমা দিন।', 'Submit the feedback first.')); return; }
-  downloadDocFile('Trainee_Feedback_Form.doc', 'Training Feedback & Assessment — Completed Form', fbResultHtml());
-}
 function submitFeedbackExaminee() {
+  const ticks = extData.feedback.ticks || {};
+  const name = document.getElementById('fbUserName').value.trim();
+  const desig = document.getElementById('fbUserDesig').value.trim();
+  const dept = document.getElementById('fbUserDept').value;
+  const unit = document.getElementById('fbUserUnit').value;
+
+  if ((ticks.name && !name) || (ticks.designation && !desig) || (ticks.department && !dept) || (ticks.unit && !unit)) {
+    toast(tx('সক্রিয় তথ্য ফিল্ডগুলো পূরণ করুন।', 'Please complete all enabled examinee information fields.'));
+    return;
+  }
+
   const qs = extData.feedback.questions || [];
-  let correct = 0;
+  let correctCount = 0;
+  const answers = {};
   qs.forEach(q => {
     const picked = document.querySelector(`input[name="fb_q_${CSS.escape(q.id)}"]:checked`);
-    if (picked && picked.value === q.correctOption) correct++;
+    if (picked) {
+      answers[q.id] = picked.value;
+      if (picked.value === q.correctOption) correctCount++;
+    }
   });
-  const name = document.getElementById('fbUserName').value.trim() || 'Trainee';
-  const answers = {};
-  qs.forEach(q => { const pk = document.querySelector(`input[name="fb_q_${CSS.escape(q.id)}"]:checked`); answers[q.id] = pk ? pk.value : ''; });
-  const gv = id => { const e = document.getElementById(id); return e ? e.value : ''; };
-  fbLastResult = { name, designation: gv('fbUserDesig'), department: gv('fbUserDept'), unit: gv('fbUserUnit'), answers, correct, total: qs.length, at: new Date().toLocaleString() };
-  document.getElementById('fbExamineeResult').innerHTML = `<div class="panel sub">
-    <strong>Submitted by:</strong> ${escapeHtml(name)} · <strong>Matched Key Score:</strong> ${correct} / ${qs.length}
-    <div class="row" style="margin-top:10px"><button type="button" class="primary" onclick="printFeedbackResult()">🖨 Print Result</button><button type="button" class="soft" onclick="downloadFeedbackFormWord()">Download Feedback Form (Word)</button></div>
+
+  extData.feedbackSubmissions = extData.feedbackSubmissions || [];
+  const subRecord = {
+    id: 'fbsub-' + Date.now(),
+    name,
+    designation: desig,
+    department: dept,
+    unit,
+    answers,
+    score: correctCount,
+    total: qs.length,
+    submittedAt: new Date().toLocaleString()
+  };
+  extData.feedbackSubmissions.unshift(subRecord);
+  localStorage.setItem(EXT_STORE_KEY, JSON.stringify(extData));
+
+  if (!useLocalStore && API) {
+    fetch(API.replace(/\/$/, '') + '/api/feedback/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(subRecord)
+    }).catch(() => {});
+  }
+
+  document.getElementById('fbExamineeResult').innerHTML = `<div class="panel sub" style="border-left:5px solid #08776f">
+    <h3>${tx('ফিডব্যাক জমা হয়েছে', 'Feedback Submitted')}</h3>
+    <p><strong>${tx('অংশগ্রহণকারী', 'Participant')}:</strong> ${escapeHtml(name || '—')} · ${escapeHtml(desig || '—')} · ${escapeHtml(localizeDeptName(dept))} · ${escapeHtml(localizeUnitName(unit))}</p>
+    <p><strong>${tx('সঠিক উত্তর', 'Matched Key Responses')}:</strong> ${correctCount} / ${qs.length}</p>
   </div>`;
-  toast(tx('ফিডব্যাক জমা হয়েছে।', 'Feedback submitted.'));
+  toast(tx('ফিডব্যাক সফলভাবে জমা দেওয়া হয়েছে।', 'Feedback response submitted.'));
 }
 
-/* 7. Others (3-Day Food & Hotel/Restaurant) */
-/* ===================== Added features (bilingual) ===================== */
-const FOOD_MENU = ['পরোটা','ডিম ভাজি','সিদ্ধ ডিম','শর্মা','সিঙ্গারা','রোল','পেয়ারা/আঙুর','আপেল','কমলা','পেঁপে','লেটুস','পানি','সবজি','ডাল','সবজি ও ডাল মিশ্রণ','কলা','খিচুড়ি/কাচ্চি বিরিয়ানি','সাদা ভাত','রুই মাছ','মুরগির মাংস','গরুর মাংস','পোলাও','রোস্ট','ডেজার্ট','মোজো','চা','কফি','টিস্যু','কলম'];
-const BN_RE = /[\u0980-\u09FF]/;
+/* 6. Others (Food & Hotel/Restaurant Arrangement) */
+const FOOD_MENU_BASE = [
+  'পরোটা, ডিম অমলেট, ডাল, চা',
+  'ভুনা খিচুড়ি, ডিম কারি, ভর্তা, চা',
+  'নান রুটি, চিকেন কারি, চা',
+  'টোস্ট বিস্কুট, কলা, সেদ্ধ ডিম, চা',
+  'লুচি, সবজি, হালুয়া, চা',
+  'সাদা ভাত, রুই মাছের ঝোল, ডাল, সালাদ',
+  'পোলাও, চিকেন রোস্ট, ডিমের কোরমা, সালাদ, ফিরনি',
+  'তেহারি / বিফ বিরিয়ানি, বোরহানি, সালাদ',
+  'সাদা ভাত, মুরগির মাংস, মসুর ডাল, সালাদ',
+  'সাদা ভাত, ইলিশ / পাবদা মাছ ভুনা, ভর্তা, ডাল',
+  'সাদা ভাত, খাসির মাংস, মিক্সড সবজি, সালাদ',
+  'ফ্রাইড রাইস, চিলি চিকেন, ভেজিটেবল, সালাদ',
+  'সিঙ্গারা, সমুচা, চা',
+  'চিকেন প্যাটিস, কেক, চা',
+  'নুডলস, সেদ্ধ ডিম, চা',
+  'ফ্রুট সালাদ, পেস্ট্রি, চা',
+  'সবজি পাকোড়া, বিস্কুট, চা',
+  'রুটি, ভাজি, চা',
+  'মিষ্টি / দই, চা',
+  'মিনারেল ওয়াটার (৫০০ মি.লি.)',
+  'মিনারেল ওয়াটার (১.৫ লিটার)',
+  'কোল্ড ড্রিংকস / জুস',
+  'কফি',
+  'ওয়েলকাম টি ও স্ন্যাকস',
+  'লাঞ্চ বক্স প্যাকেজ - ক',
+  'লাঞ্চ বক্স প্যাকেজ - খ',
+  'সন্ধ্যার চা ও হালকা নাস্তা',
+  'রাতের খাবার সেট মেনু',
+  'বিশেষ অতিথি আপ্যায়ন'
+];
 
-function splitBnEn(v) {
-  const words = String(v || '').replace(/[|\/]+/g, ' ').split(/\s+/).filter(Boolean);
-  const bn = [], en = [];
-  words.forEach(w => (BN_RE.test(w) ? bn : en).push(w));
-  const clean = a => a.join(' ').replace(/^[\s()\-,–]+|[\s()\-,–]+$/g, '').replace(/\(\s*\)/g, '').trim();
-  const b = clean(bn), e = clean(en);
-  return { bn: b || e, en: e || b };
-}
-function parseRows(text) {
-  const t = String(text || '').trim();
-  if (!t) return [];
-  let rows = t.includes('\t')
-    ? parseTsv(t).map(r => r.cols.map(c => c.trim()))
-    : t.split(/\r?\n/).filter(l => l.trim()).map(l => l.split(/,|،/).map(c => c.trim()));
-  if (rows.length && /^(name|নাম|date|তারিখ|trainer)/i.test(rows[0][0] || '')) rows = rows.slice(1);
-  return rows.filter(r => (r[0] || '').trim());
-}
-function downloadXlsx(filename, sheet, headers, rows) {
-  if (window.XLSX) {
-    const ws = XLSX.utils.aoa_to_sheet([headers, ...rows]);
-    ws['!cols'] = headers.map(() => ({ wch: 30 }));
-    const wb = XLSX.utils.book_new();
-    XLSX.utils.book_append_sheet(wb, ws, sheet);
-    XLSX.writeFile(wb, filename);
-  } else {
-    exportCsvDownload(filename.replace(/\.xlsx$/, '.csv'), headers, rows);
-    toast('Excel library not loaded (offline?) — CSV downloaded instead.');
-  }
-}
-async function getCalendarCourses() {
-  if (!currentAdmin) return [];
-  const out = [];
-  for (const y of (state.fiscalYears || [])) {
-    try {
-      const d = await api('/api/training-calendar?fiscalYearId=' + encodeURIComponent(y.id));
-      (d.trainings || []).filter(c => String(c.fiscalYearId) === String(y.id)).forEach(c => out.push({ id: c.id, title: c.trainingTitle, code: c.courseCode }));
-    } catch (e) { /* ignore */ }
-  }
-  return out;
+function getThirtyFoodMenuItems() {
+  const items = FOOD_MENU_BASE.slice(0, 29);
+  const slot30 = (extData.customItem || '').trim() || 'কাস্টম আইটেম (স্লট ৩০)';
+  items.push(slot30);
+  return items;
 }
 
-/* 1. Training Received: course dropdown from Calendar + bulk paste */
-async function fillTrvCourseSelect() {
-  const sel = document.getElementById('trvTrainingSelect');
-  if (!sel) return;
-  const courses = await getCalendarCourses();
-  const prev = sel.value;
-  const have = new Set([...sel.options].map(o => o.value));
-  courses.forEach(c => {
-    if (!c.title || have.has(c.title)) return;
-    have.add(c.title);
-    const o = document.createElement('option');
-    o.value = c.title;
-    o.textContent = c.title + (c.code ? ' (' + c.code + ')' : '');
-    sel.appendChild(o);
+function populateFoodMenuSelects() {
+  const menu = getThirtyFoodMenuItems();
+  ['othBreakfastMenu', 'othLunchMenu', 'othSnacksMenu', 'othOtherMenu'].forEach(id => {
+    const sel = document.getElementById(id);
+    if (!sel) return;
+    sel.innerHTML = '<option value="">-- ৩০টি মেনু থেকে বাছাই করুন --</option>' +
+      menu.map((item, idx) => `<option value="${escapeAttr(item)}">${idx + 1}. ${escapeHtml(item)}</option>`).join('');
   });
+}
+
+function applyMenuSelection(inputId, selectEl) {
+  if (!selectEl || !selectEl.value) return;
+  const inp = document.getElementById(inputId);
+  if (!inp) return;
+  const current = inp.value.trim();
+  const picked = selectEl.value;
+  if (!current) {
+    inp.value = picked;
+  } else if (!current.split(',').map(s => s.trim()).includes(picked)) {
+    inp.value = current + ', ' + picked;
+  }
+  selectEl.value = '';
+}
+
+function renderOthersPage() {
+  populateFoodMenuSelects();
+  const dayNum = Number(document.getElementById('othDaySelect').value) || 1;
+  loadFoodDayToForm(dayNum);
+  renderFoodDaysList();
+}
+
+function loadFoodDayToForm(dayNum) {
+  populateFoodMenuSelects();
+  const d = extData.foodDays[dayNum] || { day: dayNum, breakfast: '', lunch: '', snacks: '', others: '', hotel: '', assignedStaff: '' };
+  document.getElementById('othBreakfast').value = d.breakfast || '';
+  document.getElementById('othLunch').value = d.lunch || '';
+  document.getElementById('othSnacks').value = d.snacks || '';
+  document.getElementById('othOtherItem').value = d.others || '';
+  document.getElementById('othHotel').value = d.hotel || '';
+  document.getElementById('othAssignedStaff').value = d.assignedStaff || '';
+  document.getElementById('othOrderNo').value = extData.foodOrderNo || '';
+  document.getElementById('othCustom').value = extData.customItem || '';
+}
+
+function saveCustomMenuItem() {
+  if (!requireAdminAction()) return;
+  extData.customItem = document.getElementById('othCustom').value.trim();
+  saveExtState();
+  populateFoodMenuSelects();
+  toast(tx('মেনু স্লট ৩০ সংরক্ষিত হয়েছে।', 'Menu Slot 30 saved.'));
+}
+
+function saveFoodDay() {
+  if (!requireAdminAction()) return;
+  const dayNum = Number(document.getElementById('othDaySelect').value) || 1;
+  extData.foodOrderNo = document.getElementById('othOrderNo').value.trim();
+  extData.foodDays[dayNum] = {
+    day: dayNum,
+    breakfast: document.getElementById('othBreakfast').value.trim(),
+    lunch: document.getElementById('othLunch').value.trim(),
+    snacks: document.getElementById('othSnacks').value.trim(),
+    others: document.getElementById('othOtherItem').value.trim(),
+    hotel: document.getElementById('othHotel').value.trim(),
+    assignedStaff: document.getElementById('othAssignedStaff').value.trim()
+  };
+  saveExtState();
+  renderFoodDaysList();
+  toast(tx(`দিন ${dayNum} এর তথ্য সংরক্ষিত হয়েছে।`, `Day ${dayNum} food & venue saved.`));
+}
+
+function renderFoodDaysList() {
+  const root = document.getElementById('othList');
+  const days = [1, 2, 3, 4, 5, 6, 7].map(n => extData.foodDays[n]).filter(d => d && (d.breakfast || d.lunch || d.snacks || d.others || d.hotel || d.assignedStaff));
+  if (!days.length) {
+    root.innerHTML = '<div class="empty">এখনো কোনো দিনভিত্তিক খাবার বা হোটেল/রেস্টুরেন্টের তথ্য সংরক্ষণ করা হয়নি।</div>';
+    return;
+  }
+  root.innerHTML = `<table><thead><tr><th>দিন</th><th>সকালের নাস্তা</th><th>দুপুরের খাবার</th><th>বিকালের নাস্তা</th><th>অন্যান্য</th><th>হোটেল / রেস্টুরেন্ট</th><th>দায়িত্বপ্রাপ্ত স্টাফের নাম</th></tr></thead><tbody>
+    ${days.map(d => `<tr>
+      <td><strong>দিন ${d.day}</strong></td>
+      <td>${escapeHtml(d.breakfast || '—')}</td>
+      <td>${escapeHtml(d.lunch || '—')}</td>
+      <td>${escapeHtml(d.snacks || '—')}</td>
+      <td>${escapeHtml(d.others || '—')}</td>
+      <td>${escapeHtml(d.hotel || '—')}</td>
+      <td>${escapeHtml(d.assignedStaff || '—')}</td>
+    </tr>`).join('')}
+  </tbody></table>`;
+}
+
+function downloadThreeDayFoodWord() {
+  const days = [1, 2, 3, 4, 5, 6, 7].map(n => extData.foodDays[n]).filter(d => d && (d.breakfast || d.lunch || d.snacks || d.others || d.hotel || d.assignedStaff));
+  const exportDays = days.length ? days : [1, 2, 3].map(n => extData.foodDays[n] || { day: n, breakfast: '', lunch: '', snacks: '', others: '', hotel: '', assignedStaff: '' });
+  const body = `<p><strong>অর্ডার নম্বর (Order No.):</strong> ${escapeHtml(extData.foodOrderNo || '—')}</p>
+    <table><thead><tr><th>দিন (Day)</th><th>সকালের নাস্তা (Breakfast)</th><th>দুপুরের খাবার (Lunch)</th><th>বিকালের নাস্তা (Snacks)</th><th>অন্যান্য (Others)</th><th>হোটেল / রেস্টুরেন্ট (Hotel / Restaurant)</th><th>দায়িত্বপ্রাপ্ত স্টাফের নাম (Assigned Staff Name)</th></tr></thead><tbody>
+      ${exportDays.map(d => `<tr>
+        <td>দিন ${d.day}</td>
+        <td>${escapeHtml(d.breakfast || '—')}</td>
+        <td>${escapeHtml(d.lunch || '—')}</td>
+        <td>${escapeHtml(d.snacks || '—')}</td>
+        <td>${escapeHtml(d.others || '—')}</td>
+        <td>${escapeHtml(d.hotel || '—')}</td>
+        <td>${escapeHtml(d.assignedStaff || '—')}</td>
+      </tr>`).join('')}
+    </tbody></table>`;
+  downloadDocFile('Food_Order_Arrangement.doc', 'খাবার ও হোটেল/রেস্টুরেন্ট ব্যবস্থা (Food & Hotel/Restaurant Arrangement Order)', body);
+}
+
+function populateFoodMenuSelects() {
+  const menu = getThirtyFoodMenuItems();
+  ['othBreakfastMenu', 'othLunchMenu', 'othSnacksMenu', 'othOtherMenu'].forEach(id => {
+    const sel = document.getElementById(id);
+    if (!sel) return;
+    sel.innerHTML = '<option value="">-- Select from 30-Item Menu --</option>' +
+      menu.map((item, idx) => `<option value="${escapeAttr(item)}">${idx + 1}. ${escapeHtml(item)}</option>`).join('');
+  });
+}
+
+function applyMenuSelection(inputId, selectEl) {
+  if (!selectEl || !selectEl.value) return;
+  const inp = document.getElementById(inputId);
+  if (!inp) return;
+  const current = inp.value.trim();
+  const picked = selectEl.value;
+  if (!current) {
+    inp.value = picked;
+  } else if (!current.split(',').map(s => s.trim()).includes(picked)) {
+    inp.value = current + ', ' + picked;
+  }
+  selectEl.value = '';
+}
+
+function renderOthersPage() {
+  populateFoodMenuSelects();
+  const dayNum = Number(document.getElementById('othDaySelect').value) || 1;
+  loadFoodDayToForm(dayNum);
+  renderFoodDaysList();
+}
+
+function loadFoodDayToForm(dayNum) {
+  populateFoodMenuSelects();
+  const d = extData.foodDays[dayNum] || { day: dayNum, breakfast: '', lunch: '', snacks: '', others: '', hotel: '' };
+  document.getElementById('othBreakfast').value = d.breakfast || '';
+  document.getElementById('othLunch').value = d.lunch || '';
+  document.getElementById('othSnacks').value = d.snacks || '';
+  document.getElementById('othOtherItem').value = d.others || '';
+  document.getElementById('othHotel').value = d.hotel || '';
+  document.getElementById('othOrderNo').value = extData.foodOrderNo || '';
+  document.getElementById('othCustom').value = extData.customItem || '';
+}
+
+function saveCustomMenuItem() {
+  if (!requireAdminAction()) return;
+  extData.customItem = document.getElementById('othCustom').value.trim();
+  saveExtState();
+  populateFoodMenuSelects();
+  toast(tx('মেনু স্লট ৩০ সংরক্ষিত হয়েছে।', 'Menu Slot 30 saved.'));
+}
+
+function saveFoodDay() {
+  if (!requireAdminAction()) return;
+  const dayNum = Number(document.getElementById('othDaySelect').value) || 1;
+  extData.foodOrderNo = document.getElementById('othOrderNo').value.trim();
+  extData.foodDays[dayNum] = {
+    day: dayNum,
+    breakfast: document.getElementById('othBreakfast').value.trim(),
+    lunch: document.getElementById('othLunch').value.trim(),
+    snacks: document.getElementById('othSnacks').value.trim(),
+    others: document.getElementById('othOtherItem').value.trim(),
+    hotel: document.getElementById('othHotel').value.trim()
+  };
+  saveExtState();
+  renderFoodDaysList();
+  toast(tx(`দিন ${dayNum} এর তথ্য সংরক্ষিত হয়েছে।`, `Day ${dayNum} food & venue saved.`));
+}
+
+function renderFoodDaysList() {
+  const root = document.getElementById('othList');
+  const days = [1, 2, 3, 4, 5, 6, 7].map(n => extData.foodDays[n]).filter(d => d && (d.breakfast || d.lunch || d.snacks || d.others || d.hotel));
+  if (!days.length) {
+    root.innerHTML = '<div class="empty">No day-wise food or hotel/restaurant entries saved yet.</div>';
+    return;
+  }
+  root.innerHTML = `<table><thead><tr><th>Day</th><th>Breakfast</th><th>Lunch</th><th>Snacks</th><th>Others</th><th>Hotel / Restaurant</th></tr></thead><tbody>
+    ${days.map(d => `<tr>
+      <td><strong>Day ${d.day}</strong></td>
+      <td>${escapeHtml(d.breakfast || '—')}</td>
+      <td>${escapeHtml(d.lunch || '—')}</td>
+      <td>${escapeHtml(d.snacks || '—')}</td>
+      <td>${escapeHtml(d.others || '—')}</td>
+      <td>${escapeHtml(d.hotel || '—')}</td>
+    </tr>`).join('')}
+  </tbody></table>`;
+}
+
+function downloadThreeDayFoodWord() {
+  const days = [1, 2, 3, 4, 5, 6, 7].map(n => extData.foodDays[n]).filter(d => d && (d.breakfast || d.lunch || d.snacks || d.others || d.hotel));
+  const exportDays = days.length ? days : [1, 2, 3].map(n => extData.foodDays[n] || { day: n, breakfast: '', lunch: '', snacks: '', others: '', hotel: '' });
+  const body = `<p><strong>Order No.:</strong> ${escapeHtml(extData.foodOrderNo || '—')}</p>
+    <table><thead><tr><th>Day</th><th>Breakfast</th><th>Lunch</th><th>Snacks</th><th>Others</th><th>Hotel / Restaurant</th></tr></thead><tbody>
+      ${exportDays.map(d => `<tr>
+        <td>Day ${d.day}</td>
+        <td>${escapeHtml(d.breakfast || '—')}</td>
+        <td>${escapeHtml(d.lunch || '—')}</td>
+        <td>${escapeHtml(d.snacks || '—')}</td>
+        <td>${escapeHtml(d.others || '—')}</td>
+        <td>${escapeHtml(d.hotel || '—')}</td>
+      </tr>`).join('')}
+    </tbody></table>`;
+  downloadDocFile('Food_Order_Arrangement.doc', 'Food & Hotel/Restaurant Arrangement Order', body);
+}
+
+/* 7. Trainer Names */
+function toggleTrainerForm(show) {
+  if (show && !requireAdminAction()) return;
+  document.getElementById('trForm').classList.toggle('hidden', !show);
+}
+
+function saveTrainer() {
+  if (!requireAdminAction()) return;
+  const name = document.getElementById('trName').value.trim();
+  const designation = document.getElementById('trDesig').value.trim();
+  const department = document.getElementById('trDept').value.trim();
+  const office = document.getElementById('trOffice').value.trim();
+  if (!name) { toast(tx('প্রশিক্ষকের নাম লিখুন।', 'Enter Trainer Name.')); return; }
+  extData.trainers.push({ id: 'tr-' + Date.now(), name, designation, department, office });
+  saveExtState();
+  ['trName', 'trDesig', 'trDept', 'trOffice'].forEach(id => document.getElementById(id).value = '');
+  toggleTrainerForm(false);
+  renderTrainersPage();
+  toast(tx('প্রশিক্ষকের তথ্য সংরক্ষিত হয়েছে।', 'Trainer saved.'));
+}
+
+function importTrainersBulk() {
+  if (!requireAdminAction()) return;
+  const raw = document.getElementById('trBulk').value.trim();
+  if (!raw) { toast(tx('প্রশিক্ষকের তালিকা পেস্ট করুন।', 'Paste trainer lines first.')); return; }
+  const lines = raw.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+  lines.forEach((line, idx) => {
+    const parts = line.includes('\t') ? line.split('\t') : line.split(',');
+    const [name = '', designation = '', department = '', office = ''] = parts.map(p => p.trim());
+    if (name) extData.trainers.push({ id: 'tr-' + Date.now() + '-' + idx, name, designation, department, office });
+  });
+  saveExtState();
+  document.getElementById('trBulk').value = '';
+  document.getElementById('trBulkBox').classList.add('hidden');
+  renderTrainersPage();
+  toast(tx('প্রশিক্ষক তালিকা যুক্ত হয়েছে।', 'Trainers imported.'));
+}
+
+function deleteTrainer(id) {
+  if (!requireAdminAction()) return;
+  extData.trainers = (extData.trainers || []).filter(trItem => trItem.id !== id);
+  saveExtState();
+  renderTrainersPage();
+  toast(tx('মুছে ফেলা হয়েছে।', 'Trainer deleted.'));
+}
+
+function renderTrainersPage() {
+  const root = document.getElementById('trList');
+  const list = extData.trainers || [];
+  if (!list.length) {
+    root.innerHTML = '<div class="empty">No trainers saved yet.</div>';
+    return;
+  }
+  root.innerHTML = `<table><thead><tr><th>#</th><th>Trainer Name</th><th>Designation</th><th>Department</th><th>Office</th><th>Action</th></tr></thead><tbody>
+    ${list.map((trItem, i) => `<tr>
+      <td>${i + 1}</td>
+      <td>${escapeHtml(trItem.name)}</td>
+      <td>${escapeHtml(trItem.designation || '—')}</td>
+      <td>${escapeHtml(trItem.department || '—')}</td>
+      <td>${escapeHtml(trItem.office || '—')}</td>
+      <td><button type="button" class="danger" onclick="deleteTrainer('${escapeAttr(trItem.id)}')">Delete</button></td>
+    </tr>`).join('')}
+  </tbody></table>`;
+}
+
+/* 8. Extended Module Enhancements & Helpers */
+function openForgot() {
+  closeModal('loginModal');
+  document.getElementById('forgotErr').classList.add('hidden');
+  ['fpUser', 'fpKey', 'fpPass'].forEach(i => document.getElementById(i).value = '');
+  document.getElementById('forgotModal').classList.remove('hidden');
+  setTimeout(() => document.getElementById('fpUser').focus(), 40);
+}
+
+async function submitForgot() {
+  const b = document.getElementById('forgotErr');
+  b.classList.add('hidden');
+  try {
+    const u = document.getElementById('fpUser').value.trim(), k = document.getElementById('fpKey').value.trim(), p = document.getElementById('fpPass').value;
+    if (p.length < 12) throw new Error('Password must be at least 12 characters.');
+    await api('/api/reset-password', { method: 'POST', headers: { 'X-Setup-Key': k }, body: JSON.stringify({ username: u, newPassword: p }) });
+    closeModal('forgotModal');
+    toast('Password reset');
+    openLogin();
+  } catch (e) { b.textContent = e.message; b.classList.remove('hidden'); }
+}
+
+function applyAuthButtons() {
+  const ready = localStorage.getItem('sps_td_admin_ready') === '1' || !!currentAdmin;
+  const f = document.getElementById('forgotBtn');
+  if (f) f.classList.toggle('hidden', !ready);
+  const s = document.getElementById('setupOpenBtn');
+  if (s) s.classList.toggle('hidden', ready);
+}
+
+function saveAnswerBackup(examId, name, desig, ans) {
+  try {
+    const k = 'sps_exam_answers_' + examId;
+    const all = JSON.parse(localStorage.getItem(k) || '[]');
+    all.unshift({ at: new Date().toLocaleString(), name, desig, ans });
+    localStorage.setItem(k, JSON.stringify(all.slice(0, 200)));
+  } catch {}
+}
+
+function reviewDetailHtml(r, i) {
+  const q = exS3Questions[i];
+  if (!q) return '';
+  const opts = [['A', q.optionA], ['B', q.optionB], ['C', q.optionC], ['D', q.optionD]].filter(x => x[1]);
+  return '<div class="opt-list" style="margin-top:6px">' + opts.map(([k, v]) => {
+    const mine = r.selectedOption === k, right = r.correctOption === k;
+    const bg = right ? 'background:#e6f6f3;border-color:#08776f' : (mine ? 'background:#fff0ef;border-color:#a3332b' : '');
+    return `<div class="opt-item" style="${bg}"><span><strong>${optCodeLabel(k)})</strong> ${escapeHtml(v)}${mine ? ' <em>(Yours)</em>' : ''}${right ? ' <strong>(Correct)</strong>' : ''}</span></div>`;
+  }).join('') + '</div>';
+}
+
+function downloadSubmissionsWord() {
+  if (!currentExaminerExam || !examinerSubmissions.length) { toast('No submissions'); return; }
+  const qs = examinerQuestions || [];
+  const ex = currentExaminerExam;
+  const body = examinerSubmissions.map((s, idx) => `<div style="page-break-after:always;margin-bottom:18px">
+    <h3>${idx + 1}. ${escapeHtml(s.employeeName)} — ${escapeHtml(s.designation || '')}</h3>
+    <p>${escapeHtml(localizeDeptName(s.department))} · ${escapeHtml(localizeUnitName(s.unit))} · Score: <strong>${s.score}/${s.totalPoints}</strong> (${s.passed ? 'Passed' : 'Failed'})</p>
+    ${qs.map((q, qi) => {
+      const m = q.id && s.answers ? s.answers[q.id] : '';
+      const opts = [['A', q.optionA], ['B', q.optionB], ['C', q.optionC], ['D', q.optionD]].filter(x => x[1]);
+      return `<div style="margin:8px 0"><div><strong>${qi + 1}. ${escapeHtml(q.questionText)}</strong></div>
+        ${opts.map(([k, v]) => `<div style="margin-left:16px">${m === k ? '<b>● ' : '○ '}${optCodeLabel(k)}) ${escapeHtml(v)}${m === k ? ' (Selected)</b>' : ''}</div>`).join('')}
+      </div>`;
+    }).join('')}
+  </div>`).join('');
+  downloadDocFile(`${ex.title.replace(/[^a-zA-Z0-9_-]+/g, '_')}_Answer_Sheets.doc`, ex.title + ' — Answer Sheets', body);
+}
+
+let allCoursesCache = [];
+async function fetchAllCourses() {
+  if (allCoursesCache.length) return allCoursesCache;
+  try {
+    const ys = state.fiscalYears || [];
+    const list = [];
+    for (const y of ys) {
+      const d = await api('/api/training-calendar?fiscalYearId=' + encodeURIComponent(y.id));
+      (d.trainings || []).forEach(c => list.push(c));
+    }
+    if (list.length) allCoursesCache = list;
+  } catch {}
+  return allCoursesCache;
+}
+
+function fillSelectWithCourses(ids, courses) {
+  ids.forEach(id => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    const prev = el.value;
+    el.innerHTML = '<option value="">-- Select from Training Calendar --</option>' +
+      courses.map(c => `<option value="${escapeAttr(c.trainingTitle)}">${escapeHtml(c.trainingTitle)}</option>`).join('');
+    if (prev) el.value = prev;
+  });
+}
+
+async function fillProgramSelects() {
+  const courses = await fetchAllCourses();
+  fillSelectWithCourses(['schCalCourse', 'ntNomCalCourse', 'ntEstCalCourse'], courses);
+  fillTrainerDropdown();
+  applySchedHeaderToInputs();
+  renderTopicsList();
+}
+
+function fillTrainerDropdown() {
+  const sel = document.getElementById('schTrainer');
+  if (!sel) return;
+  const trainers = extData.trainers || [];
+  sel.innerHTML = '<option value="">-- Select Trainer --</option>' +
+    trainers.map(tr => `<option value="${escapeAttr(tr.name)}">${escapeHtml(tr.name)}${tr.designation ? ' (' + escapeHtml(tr.designation) + ')' : ''}</option>`).join('');
+}
+
+function applySchedHeaderToInputs() {
+  const h = extData.schedHeader || { course: '', place: '', trainee: '', locked: {} };
+  const map = { course: 'schCourse', place: 'schPlace', trainee: 'schTrainee' };
+  for (const [k, id] of Object.entries(map)) {
+    const el = document.getElementById(id);
+    if (!el) continue;
+    el.value = h[k] || '';
+    el.readOnly = !!(h.locked && h.locked[k]);
+  }
+  const titleEl = document.getElementById('schTitle');
+  if (titleEl) titleEl.textContent = h.course ? ('Training Schedule: ' + h.course) : '';
+}
+
+function onSchCalCourse(title) {
+  if (!title) return;
+  const el = document.getElementById('schCourse');
+  if (el && !el.readOnly) {
+    el.value = title;
+    extData.schedHeader.course = title;
+    saveExtState();
+    applySchedHeaderToInputs();
+  }
+}
+
+function schBox(k, act) {
+  if (!requireAdminAction()) return;
+  const idMap = { course: 'schCourse', place: 'schPlace', trainee: 'schTrainee' };
+  const el = document.getElementById(idMap[k]);
+  extData.schedHeader.locked = extData.schedHeader.locked || {};
+  if (act === 'save') {
+    extData.schedHeader[k] = el.value.trim();
+    extData.schedHeader.locked[k] = true;
+    saveExtState();
+    applySchedHeaderToInputs();
+    toast('Saved');
+  } else if (act === 'edit') {
+    extData.schedHeader.locked[k] = false;
+    saveExtState();
+    applySchedHeaderToInputs();
+    el.focus();
+  } else if (act === 'delete') {
+    extData.schedHeader[k] = '';
+    extData.schedHeader.locked[k] = false;
+    el.value = '';
+    saveExtState();
+    applySchedHeaderToInputs();
+    toast('Deleted');
+  }
+}
+
+function saveTopicsBulk() {
+  if (!requireAdminAction()) return;
+  const lines = document.getElementById('schTopicsBulk').value.split(/\r?\n/).map(x => x.trim()).filter(Boolean);
+  extData.topics = lines;
+  saveExtState();
+  renderTopicsList();
+  toast(lines.length + ' session names saved');
+}
+
+function renderTopicsList() {
+  const topics = extData.topics || [];
+  const cnt = document.getElementById('schTopicCount');
+  if (cnt) cnt.textContent = topics.length ? (topics.length + ' topics saved') : '';
+  const sel = document.getElementById('schTopic');
+  if (!sel) return;
+  const prev = sel.value;
+  sel.innerHTML = '<option value="">-- Select Topic --</option>' +
+    topics.map(tp => `<option value="${escapeAttr(tp)}">${escapeHtml(tp)}</option>`).join('');
   if (prev) sel.value = prev;
 }
+
+function addScheduleRow() {
+  if (!requireAdminAction()) return;
+  const date = document.getElementById('schDate').value;
+  const session = document.getElementById('schSessionSel').value;
+  const start = document.getElementById('schStart').value;
+  const end = document.getElementById('schEnd').value;
+  const time = [start, end].filter(Boolean).join(' - ');
+  const topic = document.getElementById('schTopic').value;
+  const trainer = document.getElementById('schTrainer').value;
+  const duration = document.getElementById('schDuration').value;
+  if (!topic && !trainer && !date) { toast('Enter schedule details first'); return; }
+  extData.schedules.push({ id: 'sch-' + Date.now(), date, session, time, topic, trainer, duration });
+  saveExtState();
+  renderScheduleList();
+  toast('Schedule row added');
+}
+
+function importScheduleBulk() {
+  if (!requireAdminAction()) return;
+  const raw = document.getElementById('schBulkRows').value.trim();
+  if (!raw) { toast('Paste rows first'); return; }
+  const lines = raw.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+  lines.forEach((line, idx) => {
+    const cols = (line.includes('\t') ? line.split('\t') : line.split(',')).map(c => c.trim());
+    const [date = '', session = '', time = '', topic = '', trainer = '', duration = '1'] = cols;
+    extData.schedules.push({ id: 'sch-' + Date.now() + '-' + idx, date, session, time, topic, trainer, duration });
+  });
+  saveExtState();
+  document.getElementById('schBulkRows').value = '';
+  renderScheduleList();
+  toast(lines.length + ' rows added to schedule');
+}
+
+function renderScheduleList() {
+  const root = document.getElementById('ntSchedList');
+  if (!root) return;
+  const list = extData.schedules || [];
+  if (!list.length) {
+    root.innerHTML = '<div class="empty">No training schedule sessions added yet.</div>';
+    return;
+  }
+  root.innerHTML = `<table><thead><tr><th>#</th><th>Date</th><th>Session</th><th>Time</th><th>Topic</th><th>Trainer</th><th>Duration (h)</th><th>Action</th></tr></thead><tbody>
+    ${list.map((s, i) => `<tr>
+      <td>${i + 1}</td>
+      <td>${escapeHtml(s.date || '—')}</td>
+      <td>${escapeHtml(s.session || '—')}</td>
+      <td>${escapeHtml(s.time || '—')}</td>
+      <td>${escapeHtml(s.topic || '—')}</td>
+      <td>${escapeHtml(s.trainer || '—')}</td>
+      <td>${escapeHtml(s.duration || '—')}</td>
+      <td><button type="button" class="danger" onclick="deleteScheduleSession('${escapeAttr(s.id)}')">Delete</button></td>
+    </tr>`).join('')}
+  </tbody></table>`;
+}
+
+function forwardScheduleToFeedback() {
+  const lines = (extData.schedules || []).map((s, i) => `${i + 1}. [${s.date || ''} ${s.time || ''}] ${s.topic || ''} — Trainer: ${s.trainer || ''}`);
+  extData.feedback.notes = lines.join('\n');
+  saveExtState();
+  showPage('feedback');
+  setFeedbackSide(1);
+  toast('Forwarded schedule to Feedback Setup');
+}
+
+function downloadScheduleWord() {
+  const h = extData.schedHeader || {};
+  const list = extData.schedules || [];
+  const meta = `<p><strong>Course:</strong> ${escapeHtml(h.course || '—')} &nbsp;|&nbsp; <strong>Place:</strong> ${escapeHtml(h.place || '—')} &nbsp;|&nbsp; <strong>Trainee:</strong> ${escapeHtml(h.trainee || '—')}</p>`;
+  const body = meta + `<table><thead><tr><th>SL</th><th>Date</th><th>Session</th><th>Time</th><th>Topic</th><th>Trainer</th><th>Duration (h)</th></tr></thead><tbody>
+    ${list.map((s, i) => `<tr><td>${i + 1}</td><td>${escapeHtml(s.date || '')}</td><td>${escapeHtml(s.session || '')}</td><td>${escapeHtml(s.time || '')}</td><td>${escapeHtml(s.topic || '')}</td><td>${escapeHtml(s.trainer || '')}</td><td>${escapeHtml(s.duration || '')}</td></tr>`).join('')}
+  </tbody></table>`;
+  downloadDocFile('Training_Schedule.doc', 'Training Schedule', body);
+}
+
+function parseNomineeLine(line, program) {
+  const cols = (line.includes('\t') ? line.split('\t') : line.split(',')).map(c => c.trim());
+  const [name = '', designation = '', department = '', office = ''] = cols;
+  return { id: 'nom-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6), program, name, designation, department, office };
+}
+
+function saveNominationsOnly() {
+  if (!requireAdminAction()) return;
+  const program = document.getElementById('ntNomCourse').value.trim();
+  const raw = document.getElementById('ntNomBulk').value.trim();
+  if (!raw) { toast('Paste nominee lines first'); return; }
+  const lines = raw.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+  lines.forEach(l => extData.nominations.push(parseNomineeLine(l, program)));
+  saveExtState();
+  renderNominationList();
+  toast(lines.length + ' nominees saved');
+}
+
+function generateNominationPreview() {
+  const program = document.getElementById('ntNomCourse').value.trim();
+  const list = (extData.nominations || []).filter(n => !program || n.program === program);
+  const rows = list.length ? list : extData.nominations || [];
+  const prev = document.getElementById('ntNomPreview');
+  if (!rows.length) { prev.innerHTML = '<div class="empty">No nominees to preview</div>'; return; }
+  prev.innerHTML = `<h4>Preview (${escapeHtml(program || 'All Programs')})</h4><table><thead><tr><th>#</th><th>Name</th><th>Designation</th><th>Department</th><th>Office</th></tr></thead><tbody>
+    ${rows.map((r, i) => `<tr><td>${i + 1}</td><td>${escapeHtml(r.name)}</td><td>${escapeHtml(r.designation)}</td><td>${escapeHtml(r.department)}</td><td>${escapeHtml(r.office)}</td></tr>`).join('')}
+  </tbody></table>`;
+}
+
+function saveAndGenerateNominations() {
+  saveNominationsOnly();
+  downloadNominationXlsx('bn');
+  downloadNominationXlsx('en');
+}
+
+function renderNominationList() {
+  const root = document.getElementById('ntNomList');
+  if (!root) return;
+  const list = extData.nominations || [];
+  if (!list.length) {
+    root.innerHTML = '<div class="empty">No nominated employees added yet.</div>';
+    return;
+  }
+  root.innerHTML = `<table><thead><tr><th>#</th><th>Program</th><th>Name</th><th>Designation</th><th>Department</th><th>Office</th><th>Action</th></tr></thead><tbody>
+    ${list.map((n, i) => `<tr>
+      <td>${i + 1}</td>
+      <td>${escapeHtml(n.program || '—')}</td>
+      <td>${escapeHtml(n.name)}</td>
+      <td>${escapeHtml(n.designation)}</td>
+      <td>${escapeHtml(n.department)}</td>
+      <td>${escapeHtml(n.office)}</td>
+      <td><button type="button" class="danger" onclick="deleteNominee('${escapeAttr(n.id)}')">Delete</button></td>
+    </tr>`).join('')}
+  </tbody></table>`;
+}
+
+function extractLangPart(str, langMode) {
+  const s = String(str || '').trim();
+  if (!s) return '';
+  const hasBn = /[\u0980-\u09FF]/.test(s);
+  const hasEn = /[A-Za-z]/.test(s);
+  if (!hasBn || !hasEn) return s;
+  if (langMode === 'bn') {
+    const bnMatch = s.match(/[\u0980-\u09FF0-9\s\.\-\/\(\),:]+/);
+    return bnMatch ? bnMatch[0].trim() : s;
+  } else {
+    const enMatch = s.match(/[A-Za-z0-9\s\.\-\/\(\),:&]+/);
+    return enMatch ? enMatch[0].trim() : s;
+  }
+}
+
+function downloadNominationXlsx(langMode) {
+  const list = extData.nominations || [];
+  const rows = list.map((n, i) => [
+    i + 1,
+    extractLangPart(n.name, langMode),
+    extractLangPart(n.designation, langMode),
+    extractLangPart(n.department, langMode),
+    extractLangPart(n.office, langMode),
+    n.program || ''
+  ]);
+  exportCsvDownload(`Nomination_${langMode.toUpperCase()}.csv`, ['SL', 'Name', 'Designation', 'Department', 'Office', 'Training Program'], rows);
+}
+
+function estPreview() {
+  const cnt = Math.max(1, Number(document.getElementById('ntEstCount').value) || 1);
+  const unit = Math.max(0, Number(document.getElementById('ntEstAmount').value) || 0);
+  const el = document.getElementById('ntEstCalc');
+  if (el) el.textContent = `Estimated Amount = ${cnt} × ${unit.toLocaleString()} = ${(cnt * unit).toLocaleString()} BDT`;
+}
+
+function onEstProgram() {
+  const sel = document.getElementById('ntEstDesigSel');
+  if (!sel) return;
+  const desigs = [...new Set([
+    ...(extData.trainers || []).map(t => t.designation).filter(Boolean),
+    ...(extData.schedules || []).map(s => s.trainer).filter(Boolean)
+  ])];
+  const prev = sel.value;
+  sel.innerHTML = '<option value="">-- Select Designation --</option>' +
+    desigs.map(d => `<option value="${escapeAttr(d)}">${escapeHtml(d)}</option>`).join('');
+  if (prev) sel.value = prev;
+}
+
+function pullTrainerDesignations() {
+  const fromSched = (extData.schedules || []).map(s => s.trainer).filter(Boolean);
+  const matched = fromSched.map(trName => {
+    const found = (extData.trainers || []).find(t => t.name === trName);
+    return extractLangPart(found?.designation || trName, 'en');
+  }).filter(Boolean);
+  if (!matched.length) { toast('No trainer designations found in schedule'); return; }
+  document.getElementById('ntEstDesig').value = matched.join(', ');
+  toast('Pulled trainer designations from schedule');
+}
+
+function fillRelCertSelects() {
+  const progs = [...new Set((extData.nominations || []).map(n => n.program).filter(Boolean))];
+  ['relProgram', 'certProgram'].forEach(id => {
+    const sel = document.getElementById(id);
+    if (!sel) return;
+    const prev = sel.value;
+    sel.innerHTML = '<option value="">-- All Nominated Programs --</option>' +
+      progs.map(p => `<option value="${escapeAttr(p)}">${escapeHtml(p)}</option>`).join('');
+    if (prev) sel.value = prev;
+  });
+}
+
+function generateProgramView(mode) {
+  if (!requireAdminAction()) return;
+  const prog = document.getElementById(mode === 'rel' ? 'relProgram' : 'certProgram').value;
+  const list = (extData.nominations || []).filter(n => !prog || n.program === prog);
+  if (!list.length) { toast('No nominees found for selected program'); return; }
+  const today = new Date().toISOString().slice(0, 10);
+  if (mode === 'rel') {
+    list.forEach(n => {
+      extData.releases.push({
+        id: 'rel-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6),
+        name: extractLangPart(n.name, 'bn'),
+        designation: extractLangPart(n.designation, 'bn'),
+        department: extractLangPart(n.department, 'bn'),
+        unit: extractLangPart(n.office, 'bn'),
+        date: today
+      });
+    });
+    saveExtState();
+    renderReleaseList();
+    toast('Release list generated (Bangla)');
+  } else {
+    list.forEach((n, idx) => {
+      extData.certificates.push({
+        id: 'cert-' + Date.now() + '-' + idx,
+        certNo: 'SPS-CERT-' + (1000 + extData.certificates.length + 1),
+        name: extractLangPart(n.name, 'en'),
+        designation: extractLangPart(n.designation, 'en'),
+        date: today
+      });
+    });
+    saveExtState();
+    renderCertificateList();
+    toast('Certificate list generated (English)');
+  }
+}
+
+function generateFeedbackFromSchedule() {
+  const list = extData.schedules || [];
+  if (!list.length) { toast('No schedule rows available'); return; }
+  const txt = list.map((s, i) => `${i + 1}. Topic: ${s.topic || '—'} | Trainer: ${s.trainer || '—'} | Date: ${s.date || '—'}`).join('\n');
+  document.getElementById('fbSetupNotes').value = txt;
+  extData.feedback.notes = txt;
+  saveExtState();
+  toast('Generated feedback notes from schedule');
+}
+
+async function fillTrvCourseSelect() {
+  const sel = document.getElementById('trvCourseSelect');
+  if (!sel) return;
+  const courses = await fetchAllCourses();
+  const prev = sel.value;
+  sel.innerHTML = '<option value="">-- Select Course --</option>' +
+    courses.map(c => `<option value="${escapeAttr(c.trainingTitle)}">${escapeHtml(c.trainingTitle)}</option>`).join('');
+  if (prev) sel.value = prev;
+}
+
 function importReceivedBulk() {
   if (!requireAdminAction()) return;
-  const course = (document.getElementById('trvTrainingSelect').value || document.getElementById('trvTrainingName').value || '').trim();
-  if (!course) { toast(tx('প্রথমে ক্যালেন্ডার থেকে কোর্স নির্বাচন করুন।', 'Select a course from the Calendar first.')); return; }
-  const rows = parseRows(document.getElementById('trvBulk').value);
-  if (!rows.length) { toast(tx('পেস্ট করা কোনো সারি নেই।', 'No rows pasted.')); return; }
-  const seen = new Set((extData.received || []).map(r => r.trainingName + '|' + r.name.toLowerCase()));
-  let added = 0;
-  rows.forEach((r, i) => {
-    const k = course + '|' + r[0].toLowerCase();
-    if (seen.has(k)) return;
-    seen.add(k);
-    extData.received.push({ id: 'trv-' + Date.now() + '-' + i, trainingName: course, name: r[0], designation: r[1] || '', department: r[2] || '', unit: r[3] || '' });
-    added++;
+  const selCourse = document.getElementById('trvCourseSelect')?.value || document.getElementById('trvTrainingName').value.trim();
+  const raw = document.getElementById('trvBulk').value.trim();
+  if (!raw) { toast('Paste employee rows first'); return; }
+  const lines = raw.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+  lines.forEach((line, idx) => {
+    const cols = (line.includes('\t') ? line.split('\t') : line.split(',')).map(c => c.trim());
+    const [name = '', designation = '', department = '', unit = ''] = cols;
+    if (name) {
+      extData.received.push({
+        id: 'trv-' + Date.now() + '-' + idx,
+        trainingName: selCourse || 'General Training',
+        program: selCourse || '',
+        name, designation, department, unit
+      });
+    }
   });
   saveExtState();
   document.getElementById('trvBulk').value = '';
   renderReceivedPage();
-  toast(tx(added + ' জন যুক্ত হয়েছে।', added + ' employee(s) linked to the course.'));
+  toast(lines.length + ' employees linked & saved');
 }
 
-/* 2. Recommendation: one-click generate */
-async function generateRecommendations() {
-  if (!requireAdminAction()) return;
-  let emps;
-  try { emps = (await api('/api/employees')).employees || []; } catch (e) { toast(e.message); return; }
-  const key = s => String(s || '').trim().toLowerCase().replace(/\s+/g, ' ');
-  const cnt = {};
-  (extData.received || []).forEach(r => { const k = key(r.name); (cnt[k] = cnt[k] || new Set()).add(r.trainingName); });
-  const include1 = document.getElementById('recInclude1').checked;
-  const wantN = [1, 2, 3].filter(n => document.getElementById('recInclude' + n).checked);
-  const titlesOf = k => (cnt[k] ? [...cnt[k]] : []);
-  const seen = new Set(), out = [];
-  emps.forEach((e, i) => {
-    const k = key(e.name);
-    if (!k || seen.has(k)) return;
-    seen.add(k);
-    const n = cnt[k] ? cnt[k].size : 0;
-    if (n === 0 || wantN.includes(n)) {
-      out.push({ id: 'rec-' + Date.now() + '-' + i, trainingTitle: '', name: e.name, designation: e.designation || '', department: e.department || '', unit: e.unit || '', note: n === 0 ? 'No training received' : n + ' training received' });
-    }
-  });
-  extData.recommendations = out;
-  recCandidates = out.map(r => { const k = key(r.name), t = titlesOf(k); return { key: k, name: r.name, designation: r.designation, department: r.department, unit: r.unit, count: t.length, titles: t }; });
-  afterRecGenerate();
-  saveExtState();
-  renderRecommendPage();
-  toast(tx(out.length + ' জন সুপারিশ করা হয়েছে।', out.length + ' employee(s) recommended.'));
-}
-
-/* 3. Trainer Names */
-let trEditingId = null;
-function renderTrainersPage() {
-  const root = document.getElementById('trList');
-  const list = extData.trainers || [];
-  if (!list.length) { root.innerHTML = '<div class="empty">No trainers saved yet.</div>'; return; }
-  root.innerHTML = `<table><thead><tr><th>#</th><th>Trainer Name</th><th>Designation</th><th>Department</th><th>Office</th><th>Action</th></tr></thead><tbody>
-    ${list.map((t, i) => `<tr><td>${i + 1}</td><td>${escapeHtml(t.name)}</td><td>${escapeHtml(t.designation)}</td><td>${escapeHtml(t.department)}</td><td>${escapeHtml(t.office)}</td>
-    <td style="white-space:nowrap"><button type="button" class="soft" onclick="editTrainer('${escapeAttr(t.id)}')">Edit</button> <button type="button" class="danger" onclick="deleteTrainer('${escapeAttr(t.id)}')">Delete</button></td></tr>`).join('')}</tbody></table>`;
-}
-function toggleTrainerForm(show) {
-  document.getElementById('trForm').classList.toggle('hidden', !show);
-  if (!show) trEditingId = null;
-  if (show && !trEditingId) ['trName', 'trDesig', 'trDept', 'trOffice'].forEach(id => document.getElementById(id).value = '');
-}
-function saveTrainer() {
-  if (!requireAdminAction()) return;
-  const v = id => document.getElementById(id).value.trim();
-  const rec = { name: v('trName'), designation: v('trDesig'), department: v('trDept'), office: v('trOffice') };
-  if (!rec.name) { toast(tx('প্রশিক্ষকের নাম দিন।', 'Trainer name is required.')); return; }
-  if (trEditingId) Object.assign(extData.trainers.find(t => t.id === trEditingId) || {}, rec);
-  else extData.trainers.push({ id: 'trn-' + Date.now(), ...rec });
-  saveExtState(); toggleTrainerForm(false); renderTrainersPage();
-  toast(tx('প্রশিক্ষক সংরক্ষিত হয়েছে।', 'Trainer saved.'));
-}
-function editTrainer(id) {
-  if (!requireAdminAction()) return;
-  const t = extData.trainers.find(x => x.id === id); if (!t) return;
-  trEditingId = id; toggleTrainerForm(true);
-  document.getElementById('trName').value = t.name; document.getElementById('trDesig').value = t.designation;
-  document.getElementById('trDept').value = t.department; document.getElementById('trOffice').value = t.office;
-}
-function deleteTrainer(id) {
-  if (!requireAdminAction()) return;
-  extData.trainers = extData.trainers.filter(t => t.id !== id);
-  saveExtState(); renderTrainersPage();
-}
-function importTrainersBulk() {
-  if (!requireAdminAction()) return;
-  const rows = parseRows(document.getElementById('trBulk').value);
-  if (!rows.length) { toast(tx('কোনো সারি নেই।', 'No rows pasted.')); return; }
-  rows.forEach((r, i) => extData.trainers.push({ id: 'trn-' + Date.now() + '-' + i, name: r[0], designation: r[1] || '', department: r[2] || '', office: r[3] || '' }));
-  document.getElementById('trBulk').value = '';
-  saveExtState(); renderTrainersPage();
-  toast(tx(rows.length + ' জন প্রশিক্ষক যুক্ত হয়েছে।', rows.length + ' trainer(s) added.'));
-}
-
-/* 4. Schedule */
-let schEditingId = null;
-function schBox(key, action) {
-  if (!requireAdminAction()) return;
-  const ids = { course: 'schCourse', place: 'schPlace', trainee: 'schTrainee' };
-  const h = extData.schedHeader; h.locked = h.locked || {};
-  const el = document.getElementById(ids[key]);
-  if (action === 'save') { h[key] = el.value.trim(); h.locked[key] = !!h[key]; }
-  if (action === 'edit') { h.locked[key] = false; el.readOnly = false; el.focus(); return; }
-  if (action === 'delete') { h[key] = ''; h.locked[key] = false; el.value = ''; }
-  saveExtState(); renderScheduleList();
-}
-function saveTopicsBulk() {
-  if (!requireAdminAction()) return;
-  const lines = document.getElementById('schTopicsBulk').value.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
-  lines.forEach(l => { if (!extData.topics.includes(l)) extData.topics.push(l); });
-  document.getElementById('schTopicsBulk').value = '';
-  saveExtState(); renderScheduleList();
-  toast(tx(lines.length + ' টি সেশনের নাম সংরক্ষিত।', lines.length + ' session name(s) saved.'));
-}
-function addScheduleRow() {
-  if (!requireAdminAction()) return;
-  const g = id => document.getElementById(id).value.trim();
-  const row = { date: g('schDate'), session: g('schSessionSel'), time: [g('schStart'), g('schEnd')].filter(Boolean).join(' - '), start: g('schStart'), end: g('schEnd'), topic: g('schTopic'), trainer: g('schTrainer'), duration: g('schDuration') };
-  if (!row.topic && !row.session) { toast(tx('টপিক নির্বাচন বা সেশন লিখুন।', 'Select a Topic or enter a Session.')); return; }
-  if (schEditingId) { Object.assign(extData.schedules.find(s => s.id === schEditingId) || {}, row); schEditingId = null; }
-  else extData.schedules.push({ id: 'sch-' + Date.now(), course: (extData.schedHeader || {}).course || '', ...row });
-  ['schDate', 'schSessionSel', 'schStart', 'schEnd'].forEach(id => document.getElementById(id).value = '');
-  saveExtState(); renderScheduleList();
-}
-function editScheduleRow(id) {
-  if (!requireAdminAction()) return;
-  const s = extData.schedules.find(x => x.id === id); if (!s) return;
-  schEditingId = id;
-  if (s.topic && !extData.topics.includes(s.topic)) { extData.topics.push(s.topic); schFillDropdowns(); }
-  document.getElementById('schDate').value = s.date || ''; document.getElementById('schSessionSel').value = s.session || '';
-  document.getElementById('schStart').value = s.start || ''; document.getElementById('schEnd').value = s.end || ''; document.getElementById('schTopic').value = s.topic || '';
-  document.getElementById('schTrainer').value = s.trainer || ''; document.getElementById('schDuration').value = s.duration || '1';
-  toast(tx('সম্পাদনা করে "Save Row" চাপুন।', 'Edit the values, then press Save Row.'));
-}
-function importScheduleBulk() {
-  if (!requireAdminAction()) return;
-  const rows = parseRows(document.getElementById('schBulkRows').value);
-  if (!rows.length) { toast(tx('কোনো সারি নেই।', 'No rows pasted.')); return; }
-  rows.forEach((r, i) => {
-    const topic = r[3] || '';
-    if (topic && !extData.topics.includes(topic)) extData.topics.push(topic);
-    const dur = ['1', '2', '3', '4', '5'].includes((r[5] || '').trim()) ? r[5].trim() : '1';
-    extData.schedules.push({ id: 'sch-' + Date.now() + '-' + i, course: (extData.schedHeader || {}).course || '', date: r[0] || '', session: r[1] || '', time: r[2] || '', topic, trainer: r[4] || '', duration: dur });
-  });
-  document.getElementById('schBulkRows').value = '';
-  saveExtState(); renderScheduleList();
-  toast(tx(rows.length + ' টি সারি যুক্ত হয়েছে।', rows.length + ' row(s) added.'));
-}
-function schFillDropdowns() {
-  const tp = document.getElementById('schTopic'), tr = document.getElementById('schTrainer');
-  if (!tp || !tr) return;
-  const pt = tp.value, pr = tr.value;
-  tp.innerHTML = '<option value="">-- Topic Name --</option>' + (extData.topics || []).map(x => `<option value="${escapeAttr(x)}">${escapeHtml(x)}</option>`).join('');
-  tr.innerHTML = '<option value="">-- Trainer --</option>' + (extData.trainers || []).map(x => `<option value="${escapeAttr(x.name)}">${escapeHtml(x.name)}</option>`).join('');
-  tp.value = pt; tr.value = pr;
-}
-function renderScheduleList() {
-  schFillDropdowns();
-  const h = extData.schedHeader || {}, lk = h.locked || {};
-  [['course', 'schCourse'], ['place', 'schPlace'], ['trainee', 'schTrainee']].forEach(([k, id]) => {
-    const el = document.getElementById(id);
-    if (lk[k]) { el.value = h[k] || ''; el.readOnly = true; } else el.readOnly = false;
-  });
-  document.getElementById('schTitle').textContent = h.course || '';
-  document.getElementById('schTopicCount').textContent = ' ' + (extData.topics || []).length + ' saved session names';
-  const root = document.getElementById('ntSchedList');
-  const list = extData.schedules || [];
-  if (!list.length) { root.innerHTML = '<div class="empty">No schedule rows yet.</div>'; return; }
-  root.innerHTML = `<table><thead><tr><th>#</th><th>Date</th><th>Session</th><th>Time</th><th>Topic Name</th><th>Trainer</th><th>Duration</th><th>Action</th></tr></thead><tbody>
-    ${list.map((s, i) => `<tr><td>${i + 1}</td><td>${escapeHtml(s.date || '')}</td><td>${escapeHtml(s.session || '')}</td><td>${escapeHtml(s.time || '')}</td><td>${escapeHtml(s.topic || '')}</td><td>${escapeHtml(s.trainer || '')}</td><td>${escapeHtml(s.duration || '')}${s.duration ? ' hr' : ''}</td>
-    <td style="white-space:nowrap"><button type="button" class="soft" onclick="editScheduleRow('${escapeAttr(s.id)}')">Edit</button> <button type="button" class="danger" onclick="deleteScheduleSession('${escapeAttr(s.id)}')">Delete</button></td></tr>`).join('')}</tbody></table>`;
-}
-function forwardScheduleToFeedback() {
-  if (!requireAdminAction()) return;
-  const lines = (extData.schedules || []).map((s, i) => `${i + 1}. [${[s.date, s.time].filter(Boolean).join(' ') || 'Slot'}] ${s.topic || s.session} (${s.trainer || 'Trainer'})`);
-  extData.feedback.notes = lines.join('\n') || 'Generated from schedule.';
-  saveExtState(); showPage('feedback'); setFeedbackSide(1);
-  toast(tx('ফিডব্যাক ফরম্যাটে পাঠানো হয়েছে।', 'Forwarded to Trainer Feedback Format.'));
-}
-function downloadScheduleWord() {
-  const h = extData.schedHeader || {};
-  const rows = (extData.schedules || []).map((s, i) => `<tr><td>${i + 1}</td><td>${escapeHtml(s.date || '')}</td><td>${escapeHtml(s.session || '')}</td><td>${escapeHtml(s.time || '')}</td><td>${escapeHtml(s.topic || '')}</td><td>${escapeHtml(s.trainer || '')}</td><td>${escapeHtml(s.duration || '')}</td></tr>`).join('');
-  const meta = `<h2 style="text-align:center">${escapeHtml(h.course || 'Training Schedule')}</h2><p><strong>Training Place:</strong> ${escapeHtml(h.place || '—')}<br><strong>Trainee:</strong> ${escapeHtml(h.trainee || '—')}</p>`;
-  downloadDocFile('Training_Schedule.doc', h.course || 'Training Schedule', `${meta}<table><thead><tr><th>#</th><th>Date</th><th>Session</th><th>Time</th><th>Topic Name</th><th>Trainer</th><th>Duration (hr)</th></tr></thead><tbody>${rows}</tbody></table>`);
-}
-
-/* 5. Nomination (bilingual) */
-function nomVal(n, l, k) {
-  if (n[l]) return n[l][k] || '';
-  const old = { name: n.name, designation: n.designation, department: n.department, office: n.unit };
-  return old[k] || '';
-}
-function saveAndGenerateNominations() {
-  if (!requireAdminAction()) return;
-  const course = document.getElementById('ntNomCourse').value.trim() || 'Training Program';
-  const rows = parseRows(document.getElementById('ntNomBulk').value);
-  if (!rows.length && !(extData.nominations || []).length) { toast(tx('বাল্ক ডেটা পেস্ট করুন।', 'Paste nomination rows first.')); return; }
-  rows.forEach((r, i) => {
-    const f = k => splitBnEn(r[k] || '');
-    const [nm, ds, dp, of] = [f(0), f(1), f(2), f(3)];
-    extData.nominations.push({
-      id: 'nom-' + Date.now() + '-' + i, course,
-      bn: { name: nm.bn, designation: ds.bn, department: dp.bn, office: of.bn },
-      en: { name: nm.en, designation: ds.en, department: dp.en, office: of.en }
-    });
-  });
-  document.getElementById('ntNomBulk').value = '';
-  saveExtState(); renderNominationList();
-  downloadNominationXlsx('bn');
-  setTimeout(() => downloadNominationXlsx('en'), 600);
-  toast(tx('নমিনেশন সংরক্ষিত; বাংলা ও ইংরেজি Excel ডাউনলোড হচ্ছে।', 'Saved. Downloading Bangla and English Excel files.'));
-}
-function downloadNominationXlsx(l) {
-  const list = nomByCourse();
-  if (!list.length) { toast(tx('কোনো নমিনি নেই।', 'No nominees saved.')); return; }
-  const head = l === 'bn' ? ['নাম', 'পদবি', 'বিভাগ', 'অফিস'] : ['Name', 'Designation', 'Department', 'Office'];
-  downloadXlsx(l === 'bn' ? 'Nomination_Bangla.xlsx' : 'Nomination_English.xlsx', 'Nomination', head, list.map(n => ['name', 'designation', 'department', 'office'].map(k => nomVal(n, l, k))));
-}
-function renderNominationList() {
-  const root = document.getElementById('ntNomList');
-  const list = extData.nominations || [];
-  if (!list.length) { root.innerHTML = '<div class="empty">No nominees added yet.</div>'; return; }
-  const c = (n, k) => escapeHtml(nomVal(n, 'bn', k)) + (nomVal(n, 'en', k) && nomVal(n, 'en', k) !== nomVal(n, 'bn', k) ? '<br><span class="small muted">' + escapeHtml(nomVal(n, 'en', k)) + '</span>' : '');
-  root.innerHTML = `<div class="table-wrap"><table><thead><tr><th>#</th><th>Name</th><th>Designation</th><th>Department</th><th>Office</th><th>Action</th></tr></thead><tbody>
-    ${list.map((n, i) => `<tr><td>${i + 1}</td><td>${c(n, 'name')}</td><td>${c(n, 'designation')}</td><td>${c(n, 'department')}</td><td>${c(n, 'office')}</td>
-    <td><button type="button" class="danger" onclick="deleteNominee('${escapeAttr(n.id)}')">Delete</button></td></tr>`).join('')}</tbody></table></div>`;
-}
-
-/* 6. Estimation: English designation from Schedule trainers */
-function pullTrainerDesignations() {
-  if (!requireAdminAction()) return;
-  const names = [...new Set((extData.schedules || []).map(s => s.trainer).filter(Boolean))];
-  if (!names.length) { toast(tx('শিডিউলে প্রশিক্ষক যোগ করুন।', 'Add trainers to the Schedule first.')); return; }
-  let added = 0;
-  names.forEach((n, i) => {
-    const t = extData.trainers.find(x => x.name === n);
-    const d = t ? splitBnEn(t.designation).en : '';
-    if (!d || extData.estimations.some(e => e.designation === d && e.item === 'Honorarium')) return;
-    extData.estimations.push({ id: 'est-' + Date.now() + '-' + i, designation: d, count: 1, item: 'Honorarium', amount: 0 });
-    added++;
-  });
-  saveExtState(); renderEstimationList();
-  toast(added ? tx(added + ' টি পদবি যুক্ত হয়েছে।', added + ' trainer designation(s) added.') : tx('নতুন পদবি পাওয়া যায়নি।', 'No new trainer designations found.'));
-}
-
-/* 7 & 8. Release (Bangla) / Certificate (English) */
-function renderSavedNominationPreview(rootId, l) {
-  const k = rootId === 'relList' ? 'rel' : 'cert';
-  const root = document.getElementById(rootId);
-  if (!progFilter[k]) { root.innerHTML = '<div class="empty">' + tx('প্রশিক্ষণ নির্বাচন করে Generate চাপুন।', 'Select a Training Program and press Generate.') + '</div>'; return; }
-  const list = nomByProgram(k);
-  if (!list.length) { root.innerHTML = '<div class="empty">No nominated employees saved for this program in Nomination.</div>'; return; }
-  const ks = ['name', 'designation', 'department', 'office'];
-  const H = l === 'bn' ? ['ক্রম', 'নাম', 'পদবি', 'বিভাগ', 'ইউনিট'] : ['SL', 'Name', 'Designation', 'Department', 'Unit'];
-  root.innerHTML = `<h4 style="margin:4px 0 8px">${l === 'bn' ? 'অব্যাহতি (Release) তালিকা' : 'Certificate List'} — ${escapeHtml(progFilter[k])}</h4><table><thead><tr>${H.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>
-    ${list.map((n, i) => `<tr><td>${i + 1}</td>${ks.map(x => `<td>${escapeHtml(nomVal(n, l, x))}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
-}
-function renderReleasePage() { fillRelCertSelects(); renderSavedNominationPreview('relList', 'bn'); }
-function renderCertificatePage() { fillRelCertSelects(); renderSavedNominationPreview('certList', 'en'); }
-function downloadReleaseExcel() {
-  const list = progFilter.rel ? nomByProgram('rel') : [];
-  if (!list.length) { toast(tx('প্রথমে প্রশিক্ষণ নির্বাচন করে Generate চাপুন।', 'Select a Training Program and press Generate first.')); return; }
-  downloadXlsx('Release_Bangla.xlsx', 'Release', ['নাম', 'পদবি', 'বিভাগ', 'ইউনিট'], list.map(n => ['name', 'designation', 'department', 'office'].map(k => nomVal(n, 'bn', k))));
-}
-function downloadCertificateExcel() {
-  const list = progFilter.cert ? nomByProgram('cert') : [];
-  if (!list.length) { toast(tx('প্রথমে প্রশিক্ষণ নির্বাচন করে Generate চাপুন।', 'Select a Training Program and press Generate first.')); return; }
-  downloadXlsx('Certificate_English.xlsx', 'Certificate', ['Name', 'Designation', 'Department', 'Unit'], list.map(n => ['name', 'designation', 'department', 'office'].map(k => nomVal(n, 'en', k))));
-}
-
-/* 9. Others — Food (7 days, menu dropdown, slot 30 custom) */
-function buildFoodMenus() {
-  ['othBreakfast', 'othLunch', 'othSnacks', 'othOtherItem'].forEach(id => {
-    const input = document.getElementById(id);
-    let sel = document.getElementById(id + 'Menu');
-    if (!sel) {
-      sel = document.createElement('select');
-      sel.id = id + 'Menu'; sel.className = 'menu-sel';
-      sel.onchange = () => { if (sel.value) { input.value = input.value ? input.value + ', ' + sel.value : sel.value; sel.value = ''; } };
-      input.parentNode.appendChild(sel);
-    }
-    const custom = (extData.customItem || '').trim();
-    sel.innerHTML = '<option value="">+ Add from menu</option>' + FOOD_MENU.map((m, i) => `<option value="${escapeAttr(m)}">${i + 1}. ${escapeHtml(m)}</option>`).join('') + (custom ? `<option value="${escapeAttr(custom)}">30. ${escapeHtml(custom)}</option>` : '');
-  });
-}
-function saveCustomMenuItem() {
-  if (!requireAdminAction()) return;
-  extData.customItem = document.getElementById('othCustom').value.trim();
-  saveExtState(); buildFoodMenus();
-  toast(tx('৩০ নম্বর স্লট সংরক্ষিত।', 'Menu slot 30 saved.'));
-}
-function renderOthersPage() {
-  { const on = document.getElementById('othOrderNo'); if (on && !on.value) on.value = extData.foodOrderNo || ''; }
-  buildFoodMenus();
-  document.getElementById('othCustom').value = extData.customItem || '';
-  document.getElementById('othList').innerHTML = [1, 2, 3, 4, 5, 6, 7].map(d => {
-    const it = extData.foodDays[d] || {};
-    return `<div class="q-card"><div class="row" style="justify-content:space-between"><strong>Day ${d} · ${escapeHtml(it.hotel || 'Hotel / Restaurant not assigned')}</strong>
-      <button type="button" class="soft" onclick="loadFoodDayToForm(${d})">Edit Day ${d}</button></div>
-      <div class="small" style="margin-top:6px"><strong>Breakfast:</strong> ${escapeHtml(it.breakfast || '—')} · <strong>Lunch:</strong> ${escapeHtml(it.lunch || '—')} · <strong>Snacks:</strong> ${escapeHtml(it.snacks || '—')} · <strong>Others:</strong> ${escapeHtml(it.others || '—')}</div></div>`;
-  }).join('');
-}
-function loadFoodDayToForm(d) {
-  const it = extData.foodDays[d] || {};
-  document.getElementById('othDaySelect').value = String(d);
-  document.getElementById('othBreakfast').value = it.breakfast || '';
-  document.getElementById('othLunch').value = it.lunch || '';
-  document.getElementById('othSnacks').value = it.snacks || '';
-  document.getElementById('othOtherItem').value = it.others || '';
-  document.getElementById('othHotel').value = it.hotel || '';
-}
-function saveFoodDay() {
-  if (!requireAdminAction()) return;
-  extData.foodOrderNo = document.getElementById('othOrderNo').value.trim();
-  const d = Number(document.getElementById('othDaySelect').value) || 1;
-  extData.foodDays[d] = { day: d, breakfast: document.getElementById('othBreakfast').value.trim(), lunch: document.getElementById('othLunch').value.trim(), snacks: document.getElementById('othSnacks').value.trim(), others: document.getElementById('othOtherItem').value.trim(), hotel: document.getElementById('othHotel').value.trim() };
-  saveExtState(); renderOthersPage();
-  toast(tx(`Day ${d} এর খাদ্য ও ভেন্যু তথ্য সংরক্ষিত হয়েছে।`, `Saved food & venue arrangement for Day ${d}.`));
-}
-function downloadThreeDayFoodWord() {
-  let days = [1, 2, 3, 4, 5, 6, 7].filter(d => { const it = extData.foodDays[d] || {}; return it.breakfast || it.lunch || it.snacks || it.others || it.hotel; });
-  if (!days.length) days = [1, 2, 3, 4, 5, 6, 7];
-  const rows = days.map(d => { const it = extData.foodDays[d] || {}; return `<tr><td><strong>Day ${d}</strong></td><td>${escapeHtml(it.hotel || '—')}</td><td>${escapeHtml(it.breakfast || '—')}</td><td>${escapeHtml(it.lunch || '—')}</td><td>${escapeHtml(it.snacks || '—')}</td><td>${escapeHtml(it.others || '—')}</td><td>&nbsp;</td></tr>`; }).join('');
-  downloadDocFile('Food_Order.doc', 'Food & Hotel/Restaurant Arrangement Order', `${extData.foodOrderNo ? '<p><strong>Order No: ' + escapeHtml(extData.foodOrderNo) + '</strong></p>' : ''}<table><thead><tr><th>Day</th><th>Hotel / Restaurant</th><th>Breakfast</th><th>Lunch</th><th>Snacks</th><th>Others</th><th>Staff Name (Food Distribution)</th></tr></thead><tbody>${rows}</tbody></table>`);
-}
-
-/* ===================== Additions (existing features untouched) ===================== */
-function applyAuthButtons() {
-  if (currentAdmin) localStorage.setItem('sps_td_admin_ready', '1');
-  const ready = localStorage.getItem('sps_td_admin_ready') === '1';
-  ['setupOpenBtn', 'localAdminBtn', 'setupHint'].forEach(id => { const e = document.getElementById(id); if (e) e.classList.toggle('hidden', ready); });
-}
-function openForgot() { closeModal('loginModal'); document.getElementById('forgotErr').classList.add('hidden'); document.getElementById('forgotModal').classList.remove('hidden'); }
-async function submitForgot() {
-  const username = document.getElementById('fpUser').value.trim(), setupKey = document.getElementById('fpKey').value, newPassword = document.getElementById('fpPass').value;
-  const box = document.getElementById('forgotErr');
-  const fail = m => { box.textContent = m; box.classList.remove('hidden'); };
-  if (!username || !setupKey || newPassword.length < 12) return fail(tx('সব তথ্য দিন; পাসওয়ার্ড কমপক্ষে ১২ অক্ষর।', 'Fill all fields; password needs at least 12 characters.'));
-  if (useLocalStore) return fail(tx('ব্রাউজার মোডে প্রযোজ্য নয়।', 'Not applicable in Browser Workspace Mode.'));
-  try {
-    await api('/api/forgot-password', { method: 'POST', body: JSON.stringify({ username, setupKey, newPassword }) });
-    closeModal('forgotModal'); toast(tx('পাসওয়ার্ড রিসেট হয়েছে। লগইন করুন।', 'Password reset. Please log in.')); openLogin();
-  } catch (e) { fail(e.message); }
-}
-
-/* ---------- helpers ---------- */
-function fillSel(id, items, ph) {
-  const el = document.getElementById(id); if (!el) return;
-  const prev = el.value;
-  el.innerHTML = `<option value="">${ph}</option>` + items.map(v => `<option value="${escapeAttr(v)}">${escapeHtml(v)}</option>`).join('');
-  if (prev && items.includes(prev)) el.value = prev;
-}
-async function fillProgramSelects() {
-  const titles = [...new Set((await getCalendarCourses()).map(c => c.title).filter(Boolean))];
-  ['schCalCourse', 'ntNomCalCourse', 'ntEstCalCourse'].forEach(id => fillSel(id, titles, '-- Select from Training Calendar --'));
-}
-async function makeDocx(blocks, filename) {
-  if (!window.JSZip) { toast('Word library not loaded (offline?).'); return; }
-  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const run = (t, o = {}) => `<w:r><w:rPr>${o.b ? '<w:b/>' : ''}${o.color ? `<w:color w:val="${o.color}"/>` : ''}${o.sz ? `<w:sz w:val="${o.sz}"/>` : ''}</w:rPr><w:t xml:space="preserve">${esc(t)}</w:t></w:r>`;
-  const para = (t, o = {}) => `<w:p><w:pPr>${o.center ? '<w:jc w:val="center"/>' : ''}</w:pPr>${run(t, o)}</w:p>`;
-  const cell = (t, h) => `<w:tc><w:tcPr>${h ? '<w:shd w:val="clear" w:color="auto" w:fill="DCE9F5"/>' : ''}</w:tcPr>${para(t, { b: h })}</w:tc>`;
-  const bd = ['top', 'left', 'bottom', 'right', 'insideH', 'insideV'].map(b => `<w:${b} w:val="single" w:sz="4" w:color="64788B"/>`).join('');
-  const tbl = (hd, rows) => `<w:tbl><w:tblPr><w:tblW w:w="5000" w:type="pct"/><w:tblBorders>${bd}</w:tblBorders></w:tblPr><w:tr>${hd.map(h => cell(h, 1)).join('')}</w:tr>${rows.map(r => `<w:tr>${r.map(c => cell(c)).join('')}</w:tr>`).join('')}</w:tbl><w:p/>`;
-  const body = blocks.map(b => b.h ? para(b.h, { b: 1, sz: 32, center: b.center }) : b.table ? tbl(b.table.headers, b.table.rows) : b.br ? '<w:p><w:r><w:br w:type="page"/></w:r></w:p>' : para(b.p || '', b)).join('');
-  const zip = new JSZip();
-  zip.file('[Content_Types].xml', '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>');
-  zip.file('_rels/.rels', '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>');
-  zip.file('word/document.xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>${body}<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1000" w:right="1000" w:bottom="1000" w:left="1000"/></w:sectPr></w:body></w:document>`);
-  const blob = await zip.generateAsync({ type: 'blob', mimeType: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' });
-  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = filename; a.click(); URL.revokeObjectURL(a.href);
-}
-
-/* ---------- 1. Recommendation: selection, filters, view page, Word ---------- */
 let recCandidates = [], recPicked = new Set();
 function setRecTab(t) {
   document.getElementById('recTabFilter').classList.toggle('sel', t === 'filter');
@@ -5066,163 +5576,154 @@ function setRecTab(t) {
   document.getElementById('recMainSec').classList.toggle('hidden', t !== 'filter');
   document.getElementById('recFilterSec').classList.toggle('hidden', t !== 'filter');
   document.getElementById('recViewSec').classList.toggle('hidden', t !== 'view');
-  if (t === 'view') renderSelectedEmployees();
+  if (t === 'view') renderSelectedEmployeesView();
 }
-function afterRecGenerate() {
-  recPicked = new Set([...recPicked].filter(k => recCandidates.some(c => c.key === k)));
-  const uniq = f => [...new Set(recCandidates.map(c => c[f]).filter(Boolean))];
-  fillSel('recFUnit', uniq('unit'), 'All Units'); fillSel('recFDept', uniq('department'), 'All Departments'); fillSel('recFDesig', uniq('designation'), 'All Designations');
+
+async function generateRecommendations() {
+  if (!requireAdminAction()) return;
+  const inc1 = document.getElementById('recInclude1').checked;
+  const inc2 = document.getElementById('recInclude2').checked;
+  const inc3 = document.getElementById('recInclude3').checked;
+  const allowedCounts = new Set([0]);
+  if (inc1) allowedCounts.add(1);
+  if (inc2) allowedCounts.add(2);
+  if (inc3) allowedCounts.add(3);
+
+  let emps = employeeRows;
+  if (!emps.length) {
+    try {
+      const d = await api('/api/employees');
+      emps = d.employees || [];
+    } catch {}
+  }
+  const counts = {};
+  (extData.received || []).forEach(r => {
+    const k = String(r.name || '').trim().toLowerCase();
+    if (k) counts[k] = (counts[k] || 0) + 1;
+  });
+
+  recCandidates = emps.filter(e => {
+    const c = counts[String(e.name || '').trim().toLowerCase()] || 0;
+    return allowedCounts.has(c);
+  }).map(e => ({
+    ...e,
+    completedTrainings: counts[String(e.name || '').trim().toLowerCase()] || 0
+  }));
+
+  recPicked = new Set(recCandidates.map(c => String(c.id || c.name)));
+  populateRecFilters();
+  renderRecCandidates();
+  toast(recCandidates.length + ' eligible employees generated');
+}
+
+function populateRecFilters() {
+  const units = [...new Set(recCandidates.map(c => c.unit).filter(Boolean))].sort();
+  const depts = [...new Set(recCandidates.map(c => c.department).filter(Boolean))].sort();
+  const desigs = [...new Set(recCandidates.map(c => c.designation).filter(Boolean))].sort();
+  document.getElementById('recFUnit').innerHTML = '<option value="">All Units</option>' + units.map(u => `<option value="${escapeAttr(u)}">${escapeHtml(u)}</option>`).join('');
+  document.getElementById('recFDept').innerHTML = '<option value="">All Departments</option>' + depts.map(d => `<option value="${escapeAttr(d)}">${escapeHtml(d)}</option>`).join('');
+  document.getElementById('recFDesig').innerHTML = '<option value="">All Designations</option>' + desigs.map(ds => `<option value="${escapeAttr(ds)}">${escapeHtml(ds)}</option>`).join('');
+}
+
+function filteredRecCandidates() {
+  const u = document.getElementById('recFUnit').value;
+  const d = document.getElementById('recFDept').value;
+  const ds = document.getElementById('recFDesig').value;
+  return recCandidates.filter(c => (!u || c.unit === u) && (!d || c.department === d) && (!ds || c.designation === ds));
+}
+
+function renderRecCandidates() {
+  const root = document.getElementById('recGenList');
+  const list = filteredRecCandidates();
+  if (!list.length) {
+    root.innerHTML = '<div class="empty">No matching employees. Press Generate above.</div>';
+    return;
+  }
+  root.innerHTML = `<table><thead><tr><th>Select</th><th>Name</th><th>Designation</th><th>Department</th><th>Unit</th><th>Past Trainings</th></tr></thead><tbody>
+    ${list.map(c => {
+      const key = String(c.id || c.name);
+      const checked = recPicked.has(key) ? 'checked' : '';
+      return `<tr>
+        <td><input type="checkbox" ${checked} onchange="toggleRecPick('${escapeAttr(key)}', this.checked)"></td>
+        <td>${escapeHtml(c.name)}</td>
+        <td>${escapeHtml(c.designation || '')}</td>
+        <td>${escapeHtml(c.department || '')}</td>
+        <td>${escapeHtml(c.unit || '')}</td>
+        <td>${c.completedTrainings}</td>
+      </tr>`;
+    }).join('')}
+  </tbody></table>`;
+}
+
+function toggleRecPick(key, isChecked) {
+  if (isChecked) recPicked.add(key);
+  else recPicked.delete(key);
+}
+
+function recSelectAll(stateVal) {
+  filteredRecCandidates().forEach(c => {
+    const key = String(c.id || c.name);
+    if (stateVal) recPicked.add(key);
+    else recPicked.delete(key);
+  });
   renderRecCandidates();
 }
-function recVisible() {
-  const u = document.getElementById('recFUnit').value, d = document.getElementById('recFDept').value, g = document.getElementById('recFDesig').value;
-  return recCandidates.filter(c => (!u || c.unit === u) && (!d || c.department === d) && (!g || c.designation === g));
-}
-function renderRecCandidates() {
-  const root = document.getElementById('recGenList'), list = recVisible();
-  if (!list.length) { root.innerHTML = '<div class="empty">No employees to select. Press Generate above.</div>'; return; }
-  root.innerHTML = `<table><thead><tr><th></th><th>#</th><th>Name</th><th>Designation</th><th>Department</th><th>Unit</th><th>Received</th></tr></thead><tbody>${list.map((c, i) => `<tr><td><input type="checkbox" ${recPicked.has(c.key) ? 'checked' : ''} onchange="recToggle('${escapeAttr(c.key)}',this.checked)"></td><td>${i + 1}</td><td>${escapeHtml(c.name)}</td><td>${escapeHtml(c.designation)}</td><td>${escapeHtml(localizeDeptName(c.department))}</td><td>${escapeHtml(localizeUnitName(c.unit))}</td><td title="${escapeAttr(c.titles.join('; '))}"><span class="pill">${c.count}</span> ${escapeHtml(c.titles.join('; '))}</td></tr>`).join('')}</tbody></table>`;
-}
-function recToggle(k, on) { on ? recPicked.add(k) : recPicked.delete(k); }
-function recSelectAll(on) { recVisible().forEach(c => on ? recPicked.add(c.key) : recPicked.delete(c.key)); renderRecCandidates(); }
+
 function saveSelectedEmployees() {
   if (!requireAdminAction()) return;
-  const sel = recCandidates.filter(c => recPicked.has(c.key));
-  if (!sel.length) { toast(tx('কাউকে নির্বাচন করা হয়নি।', 'No employees selected.')); return; }
-  extData.selectedEmployees = sel;
-  saveExtState(); setRecTab('view');
-  toast(tx(sel.length + ' জন সংরক্ষিত হয়েছে।', sel.length + ' selected employee(s) saved.'));
+  const chosen = recCandidates.filter(c => recPicked.has(String(c.id || c.name)));
+  extData.selectedEmployees = chosen;
+  extData.recommendations = chosen.map((c, i) => ({
+    id: 'rec-' + Date.now() + '-' + i,
+    name: c.name,
+    designation: c.designation || '',
+    department: c.department || '',
+    unit: c.unit || '',
+    note: `Completed ${c.completedTrainings} training(s)`
+  }));
+  saveExtState();
+  renderRecommendPage();
+  toast(chosen.length + ' selected employees saved');
 }
-function renderSelectedEmployees() {
-  const root = document.getElementById('recSelList'), list = extData.selectedEmployees || [];
-  if (!list.length) { root.innerHTML = '<div class="empty">No selected employees saved yet.</div>'; return; }
-  root.innerHTML = `<table><thead><tr><th>#</th><th>Name</th><th>Designation</th><th>Department</th><th>Unit</th><th>Received</th></tr></thead><tbody>${list.map((c, i) => `<tr><td>${i + 1}</td><td>${escapeHtml(c.name)}</td><td>${escapeHtml(c.designation)}</td><td>${escapeHtml(localizeDeptName(c.department))}</td><td>${escapeHtml(localizeUnitName(c.unit))}</td><td>${c.count}</td></tr>`).join('')}</tbody></table>`;
+
+function renderSelectedEmployeesView() {
+  const root = document.getElementById('recSelList');
+  const list = extData.selectedEmployees || [];
+  if (!list.length) {
+    root.innerHTML = '<div class="empty">No selected employees saved yet.</div>';
+    return;
+  }
+  root.innerHTML = `<table><thead><tr><th>#</th><th>Name</th><th>Designation</th><th>Department</th><th>Unit</th></tr></thead><tbody>
+    ${list.map((e, i) => `<tr><td>${i + 1}</td><td>${escapeHtml(e.name)}</td><td>${escapeHtml(e.designation || '')}</td><td>${escapeHtml(e.department || '')}</td><td>${escapeHtml(e.unit || '')}</td></tr>`).join('')}
+  </tbody></table>`;
 }
+
 function downloadSelectedWord() {
   const list = extData.selectedEmployees || [];
-  if (!list.length) { toast(tx('নির্বাচিত কেউ নেই।', 'No selected employees.')); return; }
-  makeDocx([{ h: 'Selected Employees for Training', center: 1 }, { table: { headers: ['SL', 'Name', 'Designation', 'Department', 'Unit', 'Previous Training'], rows: list.map((c, i) => [i + 1, c.name, c.designation, localizeDeptName(c.department), localizeUnitName(c.unit), c.count]) } }], 'Selected_Employees.docx');
+  if (!list.length) { toast('No selected employees to export'); return; }
+  const body = `<table><thead><tr><th>SL</th><th>Name</th><th>Designation</th><th>Department</th><th>Unit</th></tr></thead><tbody>
+    ${list.map((e, i) => `<tr><td>${i + 1}</td><td>${escapeHtml(e.name)}</td><td>${escapeHtml(e.designation || '')}</td><td>${escapeHtml(e.department || '')}</td><td>${escapeHtml(e.unit || '')}</td></tr>`).join('')}
+  </tbody></table>`;
+  downloadDocFile('Selected_Employees_For_Training.doc', 'Selected Employees for Training', body);
 }
 
-/* ---------- 2. Schedule ---------- */
-function onSchCalCourse(v) { if (!v) return; document.getElementById('schCourse').value = v; schBox('course', 'save'); }
-
-/* ---------- 3. Nomination: separate Save / Generate (on screen) ---------- */
-function nomByCourse() {
-  const c = document.getElementById('ntNomCourse').value.trim(), all = extData.nominations || [], f = all.filter(n => n.course === c);
-  return c && f.length ? f : all;
-}
-function saveNominationsOnly() {
-  if (!requireAdminAction()) return;
-  const course = document.getElementById('ntNomCourse').value.trim() || 'Training Program';
-  const rows = parseRows(document.getElementById('ntNomBulk').value);
-  if (!rows.length) { toast(tx('বাল্ক ডেটা পেস্ট করুন।', 'Paste nomination rows first.')); return; }
-  rows.forEach((r, i) => {
-    const f = k => splitBnEn(r[k] || ''); const [nm, ds, dp, of] = [f(0), f(1), f(2), f(3)];
-    extData.nominations.push({ id: 'nom-' + Date.now() + '-' + i, course, bn: { name: nm.bn, designation: ds.bn, department: dp.bn, office: of.bn }, en: { name: nm.en, designation: ds.en, department: dp.en, office: of.en } });
-  });
-  document.getElementById('ntNomBulk').value = '';
-  saveExtState(); renderNominationList();
-  toast(tx('নমিনেশন সংরক্ষিত হয়েছে।', 'Nomination saved.'));
-}
-function generateNominationPreview() {
-  const list = nomByCourse(), c = document.getElementById('ntNomCourse').value.trim(), box = document.getElementById('ntNomPreview');
-  if (!list.length) { box.innerHTML = '<div class="empty">No saved nominees for this program.</div>'; return; }
-  const fmt = l => `<h4 style="margin:10px 0 6px">${l === 'bn' ? 'মনোনয়ন তালিকা (বাংলা)' : 'Nomination List (English)'}${c ? ' — ' + escapeHtml(c) : ''}</h4><div class="table-wrap"><table><thead><tr>${(l === 'bn' ? ['ক্রম', 'নাম', 'পদবি', 'বিভাগ', 'অফিস'] : ['SL', 'Name', 'Designation', 'Department', 'Office']).map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${list.map((n, i) => `<tr><td>${i + 1}</td>${['name', 'designation', 'department', 'office'].map(k => `<td>${escapeHtml(nomVal(n, l, k))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-  box.innerHTML = fmt('bn') + fmt('en');
-}
-
-/* ---------- 4. Cost estimation ---------- */
-function onEstProgram() {
-  const p = document.getElementById('ntEstCalCourse').value;
-  let rows = (extData.schedules || []).filter(s => !p || s.course === p);
-  if (!rows.length) rows = extData.schedules || [];
-  const opts = [];
-  [...new Set(rows.map(s => s.trainer).filter(Boolean))].forEach(n => {
-    const t = (extData.trainers || []).find(x => x.name === n), d = t ? splitBnEn(t.designation).en : '';
-    if (d && !opts.includes(d)) opts.push(d);
-  });
-  fillSel('ntEstDesigSel', opts, '-- Designation (from Schedule Trainer) --');
-}
-function estPreview() {
-  const n = Math.max(1, Number(document.getElementById('ntEstCount').value) || 1), u = Number(document.getElementById('ntEstAmount').value) || 0;
-  document.getElementById('ntEstCalc').textContent = `Estimated Amount = ${n} × ${u.toLocaleString()} = ${(n * u).toLocaleString()} BDT`;
-}
-
-/* ---------- 5/6. Release & Certificate ---------- */
-const progFilter = { rel: '', cert: '' };
-function nomByProgram(k) { const all = extData.nominations || []; return progFilter[k] ? all.filter(n => n.course === progFilter[k]) : all; }
-function fillRelCertSelects() {
-  const p = [...new Set((extData.nominations || []).map(n => n.course).filter(Boolean))];
-  ['rel', 'cert'].forEach(k => { if (progFilter[k] && !p.includes(progFilter[k])) progFilter[k] = ''; });
-  fillSel('relProgram', p, '-- Select Training Program (from Nomination) --'); fillSel('certProgram', p, '-- Select Training Program (from Nomination) --');
-}
-function generateProgramView(k) {
-  const v = document.getElementById(k === 'rel' ? 'relProgram' : 'certProgram').value;
-  if (!v) { toast(tx('প্রশিক্ষণ নির্বাচন করুন।', 'Select a Training Program.')); return; }
-  progFilter[k] = v;
-  k === 'rel' ? renderReleasePage() : renderCertificatePage();
-  const n = nomByProgram(k).length;
-  toast(n ? tx('স্ক্রিনে দেখানো হয়েছে। ডাউনলোড ডান পাশে।', 'Generated on screen. Use the Download button on the right.') : tx('এই প্রশিক্ষণে নমিনি নেই।', 'No nominees saved for this program.'));
-}
-
-/* ---------- 7. Exam ---------- */
-function reviewDetailHtml(r, i) {
-  const q = exS3Questions.find(x => String(x.id) === String(r.questionId)) || exS3Questions[i] || {};
-  const pts = Number(q.points) || 1;
-  const opts = [['A', q.optionA], ['B', q.optionB], ['C', q.optionC], ['D', q.optionD]].filter(x => x[1]);
-  return `<div class="opt-list" style="margin-top:6px">${opts.map(([k, v]) => {
-    const isCor = k === r.correctOption, isSel = k === r.selectedOption;
-    const st = isCor ? 'background:#e6f6f3;border:1px solid #08776f' : isSel ? 'background:#fdeceb;border:1px solid #a3332b' : 'border:1px solid #e1e9f1';
-    return `<div style="padding:6px 9px;border-radius:8px;margin:3px 0;${st}"><strong>${optCodeLabel(k)})</strong> ${escapeHtml(v)}${isCor ? ' <b style="color:#08776f">✔ ' + tx('সঠিক উত্তর', 'Correct Answer') + '</b>' : ''}${isSel && !isCor ? ' <b style="color:#a3332b">✘ ' + tx('আপনার উত্তর', 'Your Answer') + '</b>' : ''}${isSel && isCor ? ' <b>(' + tx('আপনার উত্তর', 'Your Answer') + ')</b>' : ''}</div>`;
-  }).join('')}</div><div class="small" style="margin-top:4px"><strong>${tx('অবস্থা', 'Status')}:</strong> ${r.isCorrect ? tx('সঠিক', 'Right') : tx('ভুল', 'Wrong')} · <strong>${tx('নম্বর', 'Marks')}:</strong> ${r.isCorrect ? pts : 0} / ${pts}</div>`;
-}
-function saveAnswerBackup(examId, name, desig, answers) {
-  try { const m = JSON.parse(localStorage.getItem('sps_td_answers_v1') || '{}'); m[[examId, name, desig].join('|')] = answers; localStorage.setItem('sps_td_answers_v1', JSON.stringify(m)); } catch (e) { /* ignore */ }
-}
-async function downloadSubmissionsWord() {
-  if (!currentExaminerExam || !examinerSubmissions.length) { toast(tx('কোনো ফলাফল নেই।', 'No submissions available.')); return; }
-  if (!examinerQuestions.length) { try { await loadExaminerQuestions(); } catch (e) { /* ignore */ } }
-  const ex = currentExaminerExam, qs = examinerQuestions;
-  let backup = {}; try { backup = JSON.parse(localStorage.getItem('sps_td_answers_v1') || '{}'); } catch (e) { /* ignore */ }
-  const blocks = [];
-  examinerSubmissions.forEach((s, si) => {
-    const ans = s.answers || backup[[s.examId || ex.id, s.employeeName, s.designation].join('|')] || null;
-    blocks.push({ h: 'Answer Sheet ' + (si + 1) + ': ' + s.employeeName }, { p: 'Exam Name: ' + ex.title, b: 1 }, { p: 'Exam Date: ' + (s.submittedAt || '') }, { p: `Designation: ${s.designation || ''} · Department: ${s.department || ''} · Unit: ${s.unit || ''}` });
-    qs.forEach((q, i) => {
-      const pts = Number(q.points) || 1, sel = ans ? (ans[q.id] || '') : null, ok = sel !== null && sel === q.correctOption;
-      blocks.push({ p: `Q${i + 1}. ${q.questionText}`, b: 1 });
-      [['A', q.optionA], ['B', q.optionB], ['C', q.optionC], ['D', q.optionD]].filter(x => x[1]).forEach(([k, v]) => blocks.push({ p: `   ${k}) ${v}` + (k === sel ? '   ◄ Selected' : '') + (k === q.correctOption ? '   ✔ Correct' : '') }));
-      blocks.push({ p: sel === null ? 'Selected: (answer detail not stored) | Correct: ' + q.correctOption : `Selected: ${sel || 'Not answered'} | Correct: ${q.correctOption} | ${ok ? 'Right' : 'Wrong'} | Marks: ${ok ? pts : 0} / ${pts}`, color: sel === null ? '64788B' : ok ? '08776F' : 'A3332B' });
-    });
-    blocks.push({ p: `Score / Marks Obtained: ${s.score} / ${s.totalPoints} (${s.passed ? 'Passed' : 'Failed'})`, b: 1, sz: 26 });
-    if (si < examinerSubmissions.length - 1) blocks.push({ br: 1 });
-  });
-  await makeDocx(blocks, (ex.title || 'Exam').replace(/[^a-zA-Z0-9_-]+/g, '_') + '_Answer_Sheets.docx');
-}
-applyAuthButtons();
-
-/* ===== Initialization ===== */
+/* ===== Startup & Initialization ===== */
 (function init() {
   document.getElementById('apiUrl').value = API;
-  if (lang === 'bn') {
-    document.body.classList.add('bn');
-    document.documentElement.lang = 'bn';
-    document.getElementById('langBtn').textContent = 'English';
-  }
+  document.body.classList.toggle('bn', lang === 'bn');
+  document.documentElement.lang = lang;
+  document.getElementById('langBtn').textContent = lang === 'en' ? 'বাংলা' : 'English';
   applyText();
-  renderNav();
+  applyAuthButtons();
   updateModeBadge();
+
+  if (location.protocol === 'file:' && !localStorage.getItem('sps_td_api')) {
+    enableLocalWorkspaceMode(true);
+    return;
+  }
+
   refreshState();
   refreshAuth();
-
-  const params = new URLSearchParams(location.search);
-  if (params.get('examId')) {
-    showPage('exam');
-  } else if (params.get('module') === 'feedback') {
-    showPage('feedback');
-    if (params.get('side')) setFeedbackSide(Number(params.get('side')) || 3);
-  }
 })();
 </script>
 </body>
